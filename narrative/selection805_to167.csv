@@ -1,0 +1,806 @@
+id,title,year,doi,category,selected,primary_section,official_url
+A0001,Apprenticeship learning for motion planning with application to parking lot navigation,2008,10.1109/IROS.2008.4651222,L,True,VIII.C,https://doi.org/10.1109/IROS.2008.4651222
+A0002,Covariance matrix adaptation evolution strategy based on ensemble of mutations for parking navigation and maneuver of autonomous vehicles,2024,10.1016/j.eswa.2024.123565,O,False,,https://doi.org/10.1016/j.eswa.2024.123565
+A0003,A Multi-Heuristic Search-based Motion Planning for Automated Parking,2023,10.1109/ICAT57854.2023.10171306,S,False,,https://doi.org/10.1109/ICAT57854.2023.10171306
+A0004,"Fast, continuous state path smoothing to improve navigation accuracy",2015,10.1109/ICRA.2015.7139250,O,True,V.C,https://doi.org/10.1109/ICRA.2015.7139250
+A0005,A Path Planning Method for Automated Parking Systems Based on Circular Arcs and Lines with Smoothly Curves,2024,10.1109/ONCON62778.2024.10931450,G,False,,https://doi.org/10.1109/ONCON62778.2024.10931450
+A0006,Automatic parallel parking algorithm for a car-like robot using fuzzy pd+i control,2018,,G,False,,https://www.scopus.com/pages/publications/85056551845?origin=resultslist
+A0007,Hybrid curvature steer: A novel extend function for sampling-based nonholonomic motion planning in tight environments,2017,10.1109/ITSC.2017.8317757,G,True,III,https://doi.org/10.1109/ITSC.2017.8317757
+A0008,From G2 to G3 Continuity: Continuous Curvature Rate Steering Functions for Sampling-Based Nonholonomic Motion Planning,2018,10.1109/IVS.2018.8500653,G,False,,https://doi.org/10.1109/IVS.2018.8500653
+A0009,On nonholonomic mobile robots and optimal maneuvering,1989,,S,False,,https://www.scopus.com/pages/publications/0024888841?origin=resultslist
+A0010,Nonholonomic multibody mobile robots: Controllability and motion planning in the presence of obstacles,1993,10.1007/BF01891837,S,True,IV.A,https://doi.org/10.1007/BF01891837
+A0011,New method for motion planning for non-holonomic systems using partial differential equations,2017,10.23919/ACC.2017.7963599,O,False,,https://doi.org/10.23919/ACC.2017.7963599
+A0012,Improved Path Planning by Tightly Combining Lattice-Based Path Planning and Optimal Control,2021,10.1109/TIV.2020.2991951,O,True,V.C,https://doi.org/10.1109/TIV.2020.2991951
+A0013,Experience-Based Heuristic Search: Robust Motion Planning with Deep Q-Learning,2018,10.1109/ITSC.2018.8569436,L,True,VIII.C,https://doi.org/10.1109/ITSC.2018.8569436
+A0015,Planning shortest bounded-curvature paths for a class of nonholonomic vehicles among obstacles,1995,10.1109/ROBOT.1995.525466,S,False,,https://doi.org/10.1109/ROBOT.1995.525466
+A0016,Spatio-Temporal Lattice Planning Using Optimal Motion Primitives,2023,10.1109/TITS.2023.3297068,S,True,IV.A,https://doi.org/10.1109/TITS.2023.3297068
+A0017,Autonomous Parking by Successive Convexification and Compound State Triggers,2020,10.1109/ITSC45102.2020.9294698,O,False,,https://doi.org/10.1109/ITSC45102.2020.9294698
+A0018,Multi-maneuver vertical parking path planning and control in a narrow space,2022,10.1016/j.robot.2021.103964,G,True,III,https://doi.org/10.1016/j.robot.2021.103964
+A0019,Parking Planning under Limited Parking Corridor Space,2023,10.1109/TITS.2022.3219651,O,True,V.B,https://doi.org/10.1109/TITS.2022.3219651
+A0021,Optimization-Based Automated Parking Trajectory Planning in Unstructured Environments with Efficient Obstacle Query,2025,10.1109/TITS.2025.3605300,O,True,V.C,https://doi.org/10.1109/TITS.2025.3605300
+A0022,Two-Stage Trajectory Optimization for Autonomous Ground Vehicles Parking Maneuver,2019,10.1109/TII.2018.2883545,O,False,,https://doi.org/10.1109/TII.2018.2883545
+A0023,Multiobjective Optimal Parking Maneuver Planning of Autonomous Wheeled Vehicles,2020,10.1109/TIE.2019.2962482,O,False,,https://doi.org/10.1109/TIE.2019.2962482
+A0024,Design and Implementation of Deep Neural Network-Based Control for Automatic Parking Maneuver Process,2022,10.1109/TNNLS.2020.3042120,L,False,,https://doi.org/10.1109/TNNLS.2020.3042120
+A0025,Deep Learning-Based Trajectory Planning and Control for Autonomous Ground Vehicle Parking Maneuver,2023,10.1109/TASE.2022.3183610,L,True,VIII.A,https://doi.org/10.1109/TASE.2022.3183610
+A0026,Fast parallel parking for autonomous vehicles using Gompertz curves,2014,10.1109/URAI.2014.7057393,O,False,,https://doi.org/10.1109/URAI.2014.7057393
+A0027,Design and implementation of fuzzy parallel-parking control for a car-type mobile robot,2002,10.1023/A:1015664327686,K,False,,https://doi.org/10.1023/A:1015664327686
+A0028,Path planning with orientation-aware space exploration guided heuristic search for autonomous parking and maneuvering,2015,10.1109/IVS.2015.7225838,S,True,IV.B,https://doi.org/10.1109/IVS.2015.7225838
+A0029,A trajectory planning method for autonomous valet parking via solving an optimal control problem,2020,10.3390/s20226435,O,False,,https://doi.org/10.3390/s20226435
+A0030,A novel adaptive pseudospectral method for the optimal control problem of automatic car parking,2022,10.1002/asjc.2534,O,True,V.B,https://doi.org/10.1002/asjc.2534
+A0031,Conflict-constrained Multi-agent Reinforcement Learning Method for Parking Trajectory Planning,2023,10.1109/ICRA48891.2023.10160698,L,True,VIII.B,https://doi.org/10.1109/ICRA48891.2023.10160698
+A0032,Multi-maneuver Vertical Parking Trajectory Planning and Tracking Control in Narrow Environments,2024,10.1007/s42154-023-00244-1,O,False,,https://doi.org/10.1007/s42154-023-00244-1
+A0033,An Anytime Trajectory Optimizer for Accurately Parking an Autonomous Vehicle in Tiny Spaces,2025,10.1109/TVT.2025.3539446,O,False,,https://doi.org/10.1109/TVT.2025.3539446
+A0034,Hierarchical Path Planning for Automatic Parking in Constrained Scenarios via Entry-Point Guidance,2026,10.3390/machines14010112,S,False,,https://doi.org/10.3390/machines14010112
+A0035,Planning and control for a fully-automatic parallel parking assist system in narrow parking spaces,2013,10.1109/IVS.2013.6629669,S,False,,https://doi.org/10.1109/IVS.2013.6629669
+A0036,Fast Path Planning for Autonomous Vehicle Parking With Safety-Guarantee Using Hamilton-Jacobi Reachability,2026,10.1109/TVT.2026.3677282,S,True,IV.B,https://doi.org/10.1109/TVT.2026.3677282
+A0037,Fuzzy gain scheduling for parallel parking a car-like robot,2005,10.1109/TCST.2005.857401,K,False,,https://doi.org/10.1109/TCST.2005.857401
+A0038,Easy path planning and robust control for automatic parallel parking,2011,10.3182/20110828-6-IT-1002.01458,G,False,,https://doi.org/10.3182/20110828-6-IT-1002.01458
+A0039,From videogames to autonomous trucks: A new algorithm for lattice-based motion planning,2017,10.1109/IVS.2017.7995712,S,True,IV.C,https://doi.org/10.1109/IVS.2017.7995712
+A0040,Parking maneuvers of industrial-like electrical vehicles with and without trailer,2004,10.1109/TIE.2004.824855,G,False,,https://doi.org/10.1109/TIE.2004.824855
+A0041,Efficient Path Planning for Automated Valet Parking: Integrating Hybrid A* Search with Geometric Curves,2025,10.1007/s12239-024-00144-1,G,False,,https://doi.org/10.1007/s12239-024-00144-1
+A0042,Long-Horizon Motion Planning for Autonomous Vehicle Parking Incorporating Incomplete Map Information,2021,10.1109/ICRA48506.2021.9562101,S,False,,https://doi.org/10.1109/ICRA48506.2021.9562101
+A0043,An Automatic Parking Algorithm Design Using Multi-Objective Particle Swarm Optimization,2023,10.1109/ACCESS.2023.3276858,O,False,,https://doi.org/10.1109/ACCESS.2023.3276858
+A0044,Motion-Planning for Unicycles using the Invariant-Set Motion-Planner,2020,10.23919/ACC45564.2020.9147919,S,True,IV.A,https://doi.org/10.23919/ACC45564.2020.9147919
+A0045,Trajectory planning and fuzzy control for perpendicular parking,2017,10.1109/MFI.2017.8170373,G,False,,https://doi.org/10.1109/MFI.2017.8170373
+A0046,Path Tracking and Control for Parallel Parking,2020,10.1109/ICIP48927.2020.9367343,G,False,,https://doi.org/10.1109/ICIP48927.2020.9367343
+A0047,Path and control planning for autonomous vehicles in restricted space and low speed,2020,10.3390/infrastructures5050042,O,False,,https://doi.org/10.3390/infrastructures5050042
+A0048,Time-Optimal Nonlinear Model Predictive Control for Radar-based Automated Parking,2022,10.1016/j.ifacol.2022.07.579,O,False,,https://doi.org/10.1016/j.ifacol.2022.07.579
+A0049,Path planning for autonomous vehicles in unknown semi-structured environments,2010,10.1177/0278364909359210,S,True,IV.A,https://doi.org/10.1177/0278364909359210
+A0050,Knowledge-biased sampling-based path planning for automated vehicles parking,2020,10.1109/ACCESS.2020.3018731,L,False,,https://doi.org/10.1109/ACCESS.2020.3018731
+A0051,Vision approach towards fully self-reverse parking system,2014,10.1109/ICMA.2014.6885693,S,False,,https://doi.org/10.1109/ICMA.2014.6885693
+A0052,Autonomous reverse parking system based on robust path generation and improved sliding mode control,2015,10.1109/TITS.2014.2354423,S,True,IV.A,https://doi.org/10.1109/TITS.2014.2354423
+A0053,Trajectory Planning for Automated Parking Systems Using Deep Reinforcement Learning,2020,10.1007/s12239-020-0085-9,L,True,VIII.B,https://doi.org/10.1007/s12239-020-0085-9
+A0054,Hybrid path planning for non-holonomic autonomous vehicles: An experimental evaluation,2017,10.1109/MTITS.2017.8005682,S,False,,https://doi.org/10.1109/MTITS.2017.8005682
+A0055,Optimal Trajectory Planning for Autonomous Vehicles in Unstructured Environments,2024,10.1109/LCSYS.2024.3510359,O,True,V.C,https://doi.org/10.1109/LCSYS.2024.3510359
+A0056,Efficient Optimization-Based Trajectory Planning for Unmanned Systems in Confined Environments,2024,10.1109/TITS.2024.3436045,O,False,,https://doi.org/10.1109/TITS.2024.3436045
+A0057,Exact Obstacle Avoidance for Autonomous Vehicles in Polygonal Domains,2024,10.1109/TSMC.2024.3412172,O,True,V.A,https://doi.org/10.1109/TSMC.2024.3412172
+A0058,Efficient Collision Avoidance for Autonomous Vehicles in Polygonal Domains,2025,10.1109/TTE.2024.3480141,O,True,V.A,https://doi.org/10.1109/TTE.2024.3480141
+A0059,Model-Based Decision Making with Imagination for Autonomous Parking,2018,10.1109/IVS.2018.8500700,S,True,IV.C,https://doi.org/10.1109/IVS.2018.8500700
+A0060,A method of progressive constraints for nonholonomic motion planning,1998,10.1109/70.660867,S,False,,https://doi.org/10.1109/70.660867
+A0061,Motion planning in urban environments: Part II,2008,10.1109/IROS.2008.4651124,S,True,IV.C,https://doi.org/10.1109/IROS.2008.4651124
+A0062,Autonomous parking control system of four-wheeled vehicle,2017,10.1109/IVForum.2016.7835868,G,False,,https://doi.org/10.1109/IVForum.2016.7835868
+A0063,Intellegence autonomous parking control system of four-wheeled vehicle,2016,10.1109/SCM.2016.7519713,G,False,,https://doi.org/10.1109/SCM.2016.7519713
+A0064,From Reeds and Shepp's to continuous-curvature paths,2004,10.1109/TRO.2004.833789,G,True,III,https://doi.org/10.1109/TRO.2004.833789
+A0065,Trajectory planning for automated parking using multi-resolution state roadmap considering non-holonomic constraints,2014,10.1109/IVS.2014.6856433,S,False,,https://doi.org/10.1109/IVS.2014.6856433
+A0066,Path planning algorithm regarding rapid parking based on static optimization,2014,10.1109/CCIS.2014.7175819,O,False,,https://doi.org/10.1109/CCIS.2014.7175819
+A0067,Algorithmization of constrained monotonic maneuvers for an advanced driver assistant system in the intelligent urban buses,2019,10.1109/IVS.2019.8814140,S,False,,https://doi.org/10.1109/IVS.2019.8814140
+A0068,Learning Adaptive Parking Maneuvers for Self-driving Cars,2023,10.1007/978-3-031-19620-1_27,L,False,,https://doi.org/10.1007/978-3-031-19620-1_27
+A0069,Design of radial basis function-based controller for autonomous parking of wheeled vehicles,1994,,L,False,,https://www.scopus.com/pages/publications/0028592399?origin=resultslist
+A0070,Neural network architecture for trajectory generation and control of automated car parking,1996,10.1109/87.481766,L,True,VIII.A,https://doi.org/10.1109/87.481766
+A0071,Down-Sized Initialization for Optimization-Based Unstructured Trajectory Planning by only Optimizing Critical Variables,2023,10.1109/TIV.2022.3163335,O,False,,https://doi.org/10.1109/TIV.2022.3163335
+A0072,Fast Optimization-Based Trajectory Planning With Cumulative Key Constraints for Automated Parking in Unstructured Environments,2025,10.1109/TVT.2025.3555954,O,True,V.C,https://doi.org/10.1109/TVT.2025.3555954
+A0073,An automatic parking decision framework based on interactive perception prediction and multiple strategy planning,2026,10.1016/j.robot.2026.105520,S,True,IV.C,https://doi.org/10.1016/j.robot.2026.105520
+A0074,"Multimodal collaborative framework for complex parking scenarios: multimodal perception fusion, curvature‑continuous trajectory planning and hierarchical robust tracking control",2026,10.1016/j.eswa.2025.129515,G,False,,https://doi.org/10.1016/j.eswa.2025.129515
+A0075,Autonomous parallel parking system for Ackerman steering four wheelers,2010,10.1109/ICCIC.2010.5705869,G,False,,https://doi.org/10.1109/ICCIC.2010.5705869
+A0076,Optimal motion planning by reinforcement learning in autonomous mobile vehicles,2012,10.1017/S0263574711000452,L,True,VIII.B,https://doi.org/10.1017/S0263574711000452
+A0077,Parallel and diagonal parking in nonholonomic autonomous vehicles,2001,10.1016/S0952-1976(01)00004-5,G,True,III,https://doi.org/10.1016/S0952-1976(01)00004-5
+A0078,Autonomous parking and navigation by using soft-computing techniques,2004,,K,False,,https://www.scopus.com/pages/publications/32844470115?origin=resultslist
+A0080,Continuous curvature path generation based on β-spline curves for parking manoeuvres,2008,10.1016/j.robot.2007.08.004,G,True,III,https://doi.org/10.1016/j.robot.2007.08.004
+A0082,Unified path planner for parking an autonomous vehicle based on RRT,2011,10.1109/ICRA.2011.5980105,S,True,IV.C,https://doi.org/10.1109/ICRA.2011.5980105
+A0084,An Efficient Spatial-Temporal Trajectory Planner for Autonomous Vehicles in Unstructured Environments,2024,10.1109/TITS.2023.3315320,O,True,V.B,https://doi.org/10.1109/TITS.2023.3315320
+A0085,Fast A Anchor Point based Path Planning for Narrow Space Parking,2021,10.1109/ITSC48978.2021.9564837,S,False,,https://doi.org/10.1109/ITSC48978.2021.9564837
+A0086,TDR-OBCA: A Reliable Planner for Autonomous Driving in Free-Space Environment,2021,10.23919/ACC50511.2021.9483020,O,True,V.C,https://doi.org/10.23919/ACC50511.2021.9483020
+A0087,Gaussian Pseudo-spectrum Optimization-Based Fuzzy Logic Parallel Parking Trajectory Planning,2025,10.1007/s12239-024-00127-2,K,False,,https://doi.org/10.1007/s12239-024-00127-2
+A0088,Autonomous Parking Valet System: Path Planning and Control in Complex Environments,2025,10.1109/ICAISC64594.2025.10959602,S,False,,https://doi.org/10.1109/ICAISC64594.2025.10959602
+A0089,Mirroring the Parking Target: An Optimal-Control-Based Parking Motion Planner With Strengthened Parking Reliability and Faster Parking Completion,2024,10.1109/TITS.2024.3428552,O,False,,https://doi.org/10.1109/TITS.2024.3428552
+A0090,A dual-dimensionality reduction strategy for optimization-based parallel parking path planner,2025,10.1016/j.eswa.2024.125781,O,False,,https://doi.org/10.1016/j.eswa.2024.125781
+A0091,Efficient Parking Trajectory Replanner for Obstacles Scenarios:A Multi-Module Framework,2025,10.1109/ICEMCE68156.2025.11466906,S,False,,https://doi.org/10.1109/ICEMCE68156.2025.11466906
+A0092,Trajectory Planning for Autonomous Vehicles in Narrow Parking Lot with Improved Hybrid A*,2025,10.1007/s42154-024-00346-4,S,False,,https://doi.org/10.1007/s42154-024-00346-4
+A0093,A real-time optimization path planner for parking in dynamic environments,2026,10.1007/s11081-025-10065-2,O,True,V.B,https://doi.org/10.1007/s11081-025-10065-2
+A0094,Vertical parking path planning based on Reeds–Shepp curve and an improved particle swarm optimization algorithm,2026,10.1017/S0263574726103737,O,False,,https://doi.org/10.1017/S0263574726103737
+A0095,A Lightweight Optimal Trajectory Planning for Smart Summon in Highly Complex and Irregular Parking Lot Scenarios,2024,10.1109/TITS.2024.3358380,O,False,,https://doi.org/10.1109/TITS.2024.3358380
+A0096,Parallel auto-parking of a model vehicle using a self-organizing fuzzy controller,2010,10.1243/09544070JAUTO1366,G,False,,https://doi.org/10.1243/09544070JAUTO1366
+A0097,A Parking Pose and Trajectory Selection Algorithm Based on Artificial Potential Field and Particle Swarm Optimization,2022,10.14733/cadconfP.2022.988-999,O,False,,https://doi.org/10.14733/cadconfP.2022.988-999
+A0098,Model Predictive Collision Avoidance for Non-Convex Environment Using Projected C-Space,2022,10.1109/SII52469.2022.9708875,O,True,V.A,https://doi.org/10.1109/SII52469.2022.9708875
+A0099,Re-Plannable Automated Parking System with a Standalone around View Monitor for Narrow Parking Lots,2020,10.1109/TITS.2019.2891665,O,True,V.C,https://doi.org/10.1109/TITS.2019.2891665
+A0101,Realizing autonomous valet parking with automotive grade sensors,2010,10.1109/IROS.2010.5649387,G,False,,https://doi.org/10.1109/IROS.2010.5649387
+A0102,Autonomous Drift Parking using a Switched Control Strategy with Onboard Sensors,2017,10.1016/j.ifacol.2017.08.568,S,True,IV.A,https://doi.org/10.1016/j.ifacol.2017.08.568
+A0103,A local path planning for perpendicular parking in limited parking spaces,2020,10.23919/ICCAS50221.2020.9268290,O,False,,https://doi.org/10.23919/ICCAS50221.2020.9268290
+A0104,An autonomous parking system of optimally integrating bidirectional rapidly-exploring random trees∗ and parking-oriented model predictive control,2020,10.1109/ACCESS.2020.3020859,S,False,,https://doi.org/10.1109/ACCESS.2020.3020859
+A0105,Forward and Backward Motion Planning for Autonomous Parking Using Smooth-feedback Bidirectional Rapidly-exploring Random Trees∗ with Pattern Cost Penalty,2020,10.1109/CASE48305.2020.9216968,S,False,,https://doi.org/10.1109/CASE48305.2020.9216968
+A0106,Human-like motion planning for autonomous parking based on revised bidirectional rapidly-exploring random tree* with Reeds-Shepp curve,2021,10.1002/asjc.2439,S,False,,https://doi.org/10.1002/asjc.2439
+A0108,Sensor guided parallel parking system for nonholonomic vehicles,2000,,G,False,,https://www.scopus.com/pages/publications/0033695580?origin=resultslist
+A0109,HOPE: A Reinforcement Learning-Based Hybrid Policy Path Planner for Diverse Parking Scenarios,2025,10.1109/TITS.2025.3550417,L,True,VIII.C,https://doi.org/10.1109/TITS.2025.3550417
+A0110,Trajectory Planning Design for Parallel Parking of Autonomous Ground Vehicles with Improved Safe Travel Corridor,2024,10.3390/sym16091129,O,False,,https://doi.org/10.3390/sym16091129
+A0111,An Efficient Bidirectional Search Hybrid A* Method for Parking Path Planning in Adjacent Vehicle Deviation Scenarios to Enhance Passenger Comfort,2025,10.26599/JICV.2026.9210072,O,False,,https://doi.org/10.26599/JICV.2026.9210072
+A0112,An optimized path planning approach for automatic parking using hybrid A* bidirectional search,2025,10.1007/s10489-024-05915-y,S,False,,https://doi.org/10.1007/s10489-024-05915-y
+A0113,A Multi-Objective Optimization-based Path Planning Method for Parallel Parking of Autonomous Vehicle via Nonlinear Programming,2018,10.1109/ICARCV.2018.8581195,O,False,,https://doi.org/10.1109/ICARCV.2018.8581195
+A0114,Local planning using switching time optimization,2010,10.1109/COASE.2010.5584491,O,False,,https://doi.org/10.1109/COASE.2010.5584491
+A0115,Autonomous parallel parking of a car-like mobile robot by a neuro-fuzzy behavior-based controller,2005,10.1109/NAFIPS.2005.1548645,L,False,,https://doi.org/10.1109/NAFIPS.2005.1548645
+A0116,"Data-driven multi-stage multi-objective motion planning of mobile robots, application to near minimum power fuzzy parking",2015,10.1016/j.compeleceng.2014.12.008,L,False,,https://doi.org/10.1016/j.compeleceng.2014.12.008
+A0117,Motion planning for car-parking using the slice projection technique,2008,10.1109/IROS.2008.4650938,S,False,,https://doi.org/10.1109/IROS.2008.4650938
+A0118,Practical motion planning for car-parking control in narrow environment,2010,10.1049/iet-cta.2008.0380,S,True,IV.A,https://doi.org/10.1049/iet-cta.2008.0380
+A0119,The research of parking mission planning algorithm for unmanned ground vehicle,2010,10.1109/iccas.2010.5669711,K,False,,https://doi.org/10.1109/iccas.2010.5669711
+A0122,Lateral Vehicle Trajectory Planning Using a Model Predictive Control Scheme for an Automated Perpendicular Parking System,2023,10.1109/TIE.2022.3163567,O,False,,https://doi.org/10.1109/TIE.2022.3163567
+A0124,Perpendicular Parking of Car-Like Robots Allowing a Cusp on the Path,2024,10.1109/ACCESS.2020.2971250,G,False,,https://doi.org/10.1109/ACCESS.2020.2971250
+A0125,TargetTree-RRT∗: Continuous-Curvature Path Planning Algorithm for Autonomous Parking in Complex Environments,2024,10.1109/TASE.2022.3225821,S,True,IV.C,https://doi.org/10.1109/TASE.2022.3225821
+A0126,Robust Real-Time Sampling-Based Motion Planner for Autonomous Vehicles in Narrow Environments,2025,10.1109/TASE.2025.3574262,L,True,VIII.C,https://doi.org/10.1109/TASE.2025.3574262
+A0127,Intelligent parking support system for four-wheeled vehicles in consideration of human's operation error,2004,10.1109/ICSMC.2004.1400960,K,False,,https://doi.org/10.1109/ICSMC.2004.1400960
+A0128,Optimal control of a vehicle during parking,2004,10.1016/S1474-6670(17)31344-7,G,False,,https://doi.org/10.1016/S1474-6670(17)31344-7
+A0129,Autonomous Path Planning for Road Vehicles in Narrow Environments: An Efficient Continuous Curvature Approach,2017,10.1155/2017/2521638,G,False,,https://doi.org/10.1155/2017/2521638
+A0130,"RRT∗-Connect: Faster, asymptotically optimal motion planning",2015,10.1109/ROBIO.2015.7419012,S,True,IV.C,https://doi.org/10.1109/ROBIO.2015.7419012
+A0131,Autonomous multi-story navigation for valet parking,2016,10.1109/ITSC.2016.7795698,S,False,,https://doi.org/10.1109/ITSC.2016.7795698
+A0132,Computation of time optimal movements for autonomous parking of non-holonomic mobile platforms,2001,10.1109/ROBOT.2001.933030,O,True,V.B,https://doi.org/10.1109/ROBOT.2001.933030
+A0134,Multiple-Vehicle Cooperative Autonomous Parking Trajectory Planning Using Connected Fifth Degree Polynomials and Genetic Algorithm Optimization,2026,10.1109/TIV.2024.3365328,O,False,,https://doi.org/10.1109/TIV.2024.3365328
+A0135,A Hybrid Optimization Algorithm for Automatic Parking Trajectory Planning in Complex Scenarios,2023,10.1109/ICMEE59781.2023.10525322,O,False,,https://doi.org/10.1109/ICMEE59781.2023.10525322
+A0136,NFOMP: Neural Field for Optimal Motion Planner of Differential Drive Robots With Nonholonomic Constraints,2022,10.1109/LRA.2022.3196886,L,False,,https://doi.org/10.1109/LRA.2022.3196886
+A0137,Motion planning for urban driving using RRT,2008,10.1109/IROS.2008.4651075,S,False,,https://doi.org/10.1109/IROS.2008.4651075
+A0138,Performance analysis of path planners for autonomous parking control,2014,10.1109/URAI.2014.7057504,S,False,,https://doi.org/10.1109/URAI.2014.7057504
+A0139,Performance analysis of path planners for car-like vehicles toward automatic parking control,2014,10.1007/s11370-013-0140-8,S,False,,https://doi.org/10.1007/s11370-013-0140-8
+A0140,Smooth motion planning for car-like vehicles,2001,10.1109/70.954762,G,True,III,https://doi.org/10.1109/70.954762
+A0141,Kinodynamic motion planning: Connecting exploration trees using trajectory optimization methods,2004,10.1109/robot.2004.1308894,O,False,,https://doi.org/10.1109/robot.2004.1308894
+A0143,Sensor-based control architecture for a car-like vehicle,1998,,G,False,,https://www.scopus.com/pages/publications/0032309344?origin=resultslist
+A0144,A motion planner for car-like robots based on a mixed global/local approach,1990,10.1109/IROS.1990.262494,F,False,,https://doi.org/10.1109/IROS.1990.262494
+A0145,A Motion Planner for Nonholonomic Mobile Robots,1994,10.1109/70.326564,G,True,III,https://doi.org/10.1109/70.326564
+A0146,A Graph-Based Algorithm for Optimal Control of Switched Systems:An Application to Car Parking,2021,10.1109/TAC.2021.3060706,S,False,,https://doi.org/10.1109/TAC.2021.3060706
+A0147,A motion planning approach to fast parking control of mobile robots,2003,,F,False,,https://www.scopus.com/pages/publications/0345307678?origin=resultslist
+A0148,Fast Parking Control of Mobile Robots: A Motion Planning Approach With Experimental Validation,2004,10.1109/TCST.2004.826964,F,True,VII.B,https://doi.org/10.1109/TCST.2004.826964
+A0150,Trajectory Folding-based Path Planning for Automated Parking System,2018,10.1109/ITSC.2018.8569936,G,False,,https://doi.org/10.1109/ITSC.2018.8569936
+A0151,Robust parking path planning with error-adaptive sampling under perception uncertainty,2020,10.3390/s20123560,S,False,,https://doi.org/10.3390/s20123560
+A0152,Docking task for nonholonomic mobile robots,2006,10.1109/ROBOT.2006.1642273,O,False,,https://doi.org/10.1109/ROBOT.2006.1642273
+A0153,A fuzzy logic-based adaptive dynamic window approach for path planning of automated driving mining truck,2021,10.1109/ICM46511.2021.9385634,S,False,,https://doi.org/10.1109/ICM46511.2021.9385634
+A0154,A perception-driven autonomous urban vehicle,2008,10.1002/rob.20262,S,True,IV.A,https://doi.org/10.1002/rob.20262
+A0155,Autonomous Vehicle Parking in Dynamic Environments: An Integrated System with Prediction and Motion Planning,2022,10.1109/ICRA46639.2022.9812309,S,True,IV.C,https://doi.org/10.1109/ICRA46639.2022.9812309
+A0157,Pseudospectral motion planning techniques for autonomous obstacle avoidance,2007,10.1109/CDC.2007.4434545,O,False,,https://doi.org/10.1109/CDC.2007.4434545
+A0158,Pseudospectral motion planning for autonomous vehicles,2009,10.2514/1.39697,O,False,,https://doi.org/10.2514/1.39697
+A0159,Autonomous fuzzy parking control of a car-like mobile robot,2003,10.1109/TSMCA.2003.811766,G,False,,https://doi.org/10.1109/TSMCA.2003.811766
+A0160,Parking guidance system for front wheel steering vehicles using trajectory generation,2003,10.1109/ITSC.2003.1252787,L,False,,https://doi.org/10.1109/ITSC.2003.1252787
+A0161,A unified motion planning method for parking an autonomous vehicle in the presence of irregularly placed obstacles,2015,10.1016/j.knosys.2015.04.016,O,True,V.A,https://doi.org/10.1016/j.knosys.2015.04.016
+A0162,Spatio-temporal decomposition: a knowledge-based initialization strategy for parallel parking motion optimization,2016,10.1016/j.knosys.2016.06.008,O,False,,https://doi.org/10.1016/j.knosys.2016.06.008
+A0163,Time-Optimal Maneuver Planning in Automatic Parallel Parking Using a Simultaneous Dynamic Optimization Approach,2016,10.1109/TITS.2016.2546386,O,True,V.C,https://doi.org/10.1109/TITS.2016.2546386
+A0164,Automatic parking of self-driving car based on LiDAR,2017,10.5194/isprs-archives-XLII-2-W7-241-2017,S,False,,https://doi.org/10.5194/isprs-archives-XLII-2-W7-241-2017
+A0165,Simultaneous versus joint computing: A case study of multi-vehicle parking motion planning,2017,10.1016/j.jocs.2017.03.015,O,False,,https://doi.org/10.1016/j.jocs.2017.03.015
+A0166,Collaborative Mapping and Autonomous Parking for Multi-Story Parking Garage,2018,10.1109/TITS.2018.2791430,S,False,,https://doi.org/10.1109/TITS.2018.2791430
+A0168,Automatic parking path planning and tracking control research for intelligent vehicles,2020,10.3390/app10249100,G,False,,https://doi.org/10.3390/app10249100
+A0169,Maneuver Planning for Automatic Parking with Safe Travel Corridors: A Numerical Optimal Control Approach,2020,,O,False,,https://www.scopus.com/pages/publications/85090154625?origin=resultslist
+A0171,Parallel Parking Path Planning and Tracking Control Based on Adaptive Algorithms,2021,10.1007/s12239-021-0086-3,G,False,,https://doi.org/10.1007/s12239-021-0086-3
+A0172,Online Trajectory Replanning for Sudden Environmental Changes during Automated Parking: A Parallel Stitching Method,2022,10.1109/TIV.2022.3156429,S,True,IV.C,https://doi.org/10.1109/TIV.2022.3156429
+A0173,Optimization-Based Trajectory Planning for Autonomous Parking With Irregularly Placed Obstacles: A Lightweight Iterative Framework,2022,10.1109/TITS.2021.3109011,O,True,V.C,https://doi.org/10.1109/TITS.2021.3109011
+A0174,Mixed-Integer and Conditional Trajectory Planning for an Autonomous Mining Truck in Loading/Dumping Scenarios: A Global Optimization Approach,2023,10.1109/TIV.2022.3214777,S,False,,https://doi.org/10.1109/TIV.2022.3214777
+A0175,Parallel Parking Path Planning in Narrow Space Based on a Three-Stage Curve Interpolation Method,2023,10.1109/ACCESS.2023.3310256,G,False,,https://doi.org/10.1109/ACCESS.2023.3310256
+A0176,A rapid iterative trajectory planning method for automated parking through differential flatness,2024,10.1016/j.robot.2024.104816,O,True,V.B,https://doi.org/10.1016/j.robot.2024.104816
+A0177,A Human-Like Parking Trajectory Planning Approach for Autonomous Vehicle Load Tasks in Mining Site,2025,10.1007/s42154-025-00358-8,L,False,,https://doi.org/10.1007/s42154-025-00358-8
+A0178,Automated Valet Parking Trajectory Planning With Dual-Branch Conditional Transformer,2026,10.1109/OJITS.2026.3658779,L,True,VIII.D,https://doi.org/10.1109/OJITS.2026.3658779
+A0179,Energy-efficient hierarchical motion planner for automated parking based on pseudospectral methods,2026,10.1016/j.robot.2026.105595,O,True,V.B,https://doi.org/10.1016/j.robot.2026.105595
+A0180,Parking Trajectory Planning for Autonomous Mining Trucks: A Global Optimal Method Based on Divide-and-Conquer Strategy,2026,10.1109/TVT.2025.3604481,S,True,IV.C,https://doi.org/10.1109/TVT.2025.3604481
+A0181,Trajectory Planning for Autonomous Valet Parking in Narrow Environments With Enhanced Hybrid A∗ Search and Nonlinear Optimization,2023,10.1109/TIV.2023.3268088,S,False,,https://doi.org/10.1109/TIV.2023.3268088
+A0182,Application of fuzzy control strategy in automatic parking path planning,2012,10.1109/IHMSC.2012.128,G,False,,https://doi.org/10.1109/IHMSC.2012.128
+A0183,Automatic parking path optimization based on Bezier curve fitting,2012,10.1109/ICAL.2012.6308145,G,False,,https://doi.org/10.1109/ICAL.2012.6308145
+A0184,Master general parking skill via deep learning,2017,10.1109/IVS.2017.7995836,L,True,VIII.A,https://doi.org/10.1109/IVS.2017.7995836
+A0185,Path planning for autonomous car parking,2018,10.1115/DSCC2018-9195,F,True,VII.B,https://doi.org/10.1115/DSCC2018-9195
+A0186,Multi-optimization of N3-splines for autonomous parking,2011,10.1109/CDC.2011.6161095,O,False,,https://doi.org/10.1109/CDC.2011.6161095
+A0187,Nonholonomic path planning based on virtual obstacle in circuit map,2007,10.1109/ICITECHNOLOGY.2007.4290434,F,False,,https://doi.org/10.1109/ICITECHNOLOGY.2007.4290434
+A0188,Parking Like a Human: A Direct Trajectory Planning Solution,2017,10.1109/TITS.2017.2687047,S,True,IV.A,https://doi.org/10.1109/TITS.2017.2687047
+A0189,An Automated Parking Trajectory Planning Method Based on Safe Parking Corridors,2023,10.1109/CVCI59596.2023.10397154,O,False,,https://doi.org/10.1109/CVCI59596.2023.10397154
+A0190,Chance-Constrained Trajectory Optimization for Automatic Parking Based on Conservative Approximation,2024,10.1109/TVT.2023.3342421,O,False,,https://doi.org/10.1109/TVT.2023.3342421
+A0191,Vertical Parking Trajectory Planning with the Combination of Numerical Optimization Method and Gradient Lifting Decision Tree,2024,10.1109/TCE.2023.3321109,L,False,,https://doi.org/10.1109/TCE.2023.3321109
+A0192,Automated parking trajectory planning: a hybrid curve search and nonlinear optimisation approach,2025,10.1080/23335777.2024.2385910,S,False,,https://doi.org/10.1080/23335777.2024.2385910
+A0193,Priority-Driven Conflict-Based Search for Cooperative Multi-Vehicle Path Planning in Automated Valet Parking,2025,10.1109/CVCI66304.2025.11348147,S,False,,https://doi.org/10.1109/CVCI66304.2025.11348147
+A0194,A Roadside End-to-End Model for Rapid Parking Path Planning Over the Occupancy Grid Map,2026,10.1049/itr2.70177,L,True,VIII.D,https://doi.org/10.1049/itr2.70177
+A0195,Automated Parking Planning Based on Safety Corridor Constraints and Parking Space Matching,2026,10.1109/TITS.2026.3715511,S,False,,https://doi.org/10.1109/TITS.2026.3715511
+A0196,Efficient Topology-Aware Motion Planning for AVP in Large-Scale Occupancy Map,2026,10.1109/TITS.2025.3628926,S,False,,https://doi.org/10.1109/TITS.2025.3628926
+A0199,Automatic parallel parking,2003,10.1109/ITSC.2003.1252673,G,False,,https://doi.org/10.1109/ITSC.2003.1252673
+A0200,Optimal Localized Trajectory Planning of Multiple Non-holonomic Vehicles,2021,10.1109/CCTA48906.2021.9658995,S,False,,https://doi.org/10.1109/CCTA48906.2021.9658995
+A0201,Final Parking State Optimization and Two-Stage Path Planning in Dynamic Parking Lot Considering Comfort of Passenger Boarding and Alighting,2025,10.1109/TITS.2025.3602157,O,True,V.B,https://doi.org/10.1109/TITS.2025.3602157
+A0202,Research on automatic parking systems based on parking scene recognition,2017,10.1109/ACCESS.2017.2760201,G,True,III,https://doi.org/10.1109/ACCESS.2017.2760201
+A0204,Motion description language and a hybrid architecture for motion planning with nonholonomic robots,1995,10.1109/ROBOT.1995.525560,K,False,,https://doi.org/10.1109/ROBOT.1995.525560
+A0205,Autonomous parallel parking of four wheeled vehicles utilizing adoptive fuzzy - Neuro control system,2014,10.1109/tenconspring.2014.6863112,L,False,,https://doi.org/10.1109/tenconspring.2014.6863112
+A0206,Multi-objective dynamic optimization with genetic algorithms for automatic parking,2007,10.1007/s00500-006-0066-6,K,False,,https://doi.org/10.1007/s00500-006-0066-6
+A0207,Trajectory planning for automated buses in parking areas,2021,10.1109/ICSTCC52150.2021.9607247,S,False,,https://doi.org/10.1109/ICSTCC52150.2021.9607247
+A0208,Improved Hybrid A-Star Algorithm for Path Planning in Autonomous Parking System Based on Multi-Stage Dynamic Optimization,2023,10.1007/s12239-023-0038-1,S,False,,https://doi.org/10.1007/s12239-023-0038-1
+A0209,Analysis and Improvement of Geometric Parallel Parking Methods with Respect to the Minimum Final Lateral Distance to the Parking Spot,2021,10.1007/s13177-021-00256-3,G,False,,https://doi.org/10.1007/s13177-021-00256-3
+A0210,Path planning with limited numbers of maneuvers for automatic guided vehicles: An optimization-based approach,2017,10.1109/MED.2017.7984119,S,False,,https://doi.org/10.1109/MED.2017.7984119
+A0211,A control system for autonomous vehicle valet parking,2013,10.1109/ICCAS.2013.6704211,G,False,,https://doi.org/10.1109/ICCAS.2013.6704211
+A0212,Control of the autonomous mobile robot DREAM-1 for a parallel parking,1996,10.1016/0378-4754(95)00065-8,K,False,,https://doi.org/10.1016/0378-4754(95)00065-8
+A0213,A real-time intelligent parallel parking system for a car like mobile robot,2012,10.1109/AISP.2012.6313804,K,False,,https://doi.org/10.1109/AISP.2012.6313804
+A0214,Optimal collision free path planning for an autonomous articulated vehicle with two trailers,2017,10.1109/ICIT.2017.7915472,O,False,,https://doi.org/10.1109/ICIT.2017.7915472
+A0215,Authoritative intelligent perfect parallel parking based on fuzzy logic controller for Car-Type mobile robot,2011,10.1109/ITNG.2011.31,K,False,,https://doi.org/10.1109/ITNG.2011.31
+A0216,Junior: The Stanford entry in the urban challenge,2008,10.1002/rob.20258,S,False,,https://doi.org/10.1002/rob.20258
+A0217,A trajectory planning method based on forward path generation and backward tracking algorithm for Automatic Parking Systems,2014,10.1109/ITSC.2014.6957774,G,True,III,https://doi.org/10.1109/ITSC.2014.6957774
+A0218,Real-Time near-optimal path and maneuver planning in automatic parking using a simultaneous dynamic optimization approach,2017,10.1109/IVS.2017.7995719,O,True,V.A,https://doi.org/10.1109/IVS.2017.7995719
+A0219,An inverse vehicle model for a neural-networkbased integrated lateral and longitudinal automatic parking controller,2019,10.3390/electronics8121452,L,False,,https://doi.org/10.3390/electronics8121452
+A0220,Automatic parking controller with a twin artificial neural network architecture,2019,10.1155/2019/4801985,L,False,,https://doi.org/10.1155/2019/4801985
+A0221,Autonomous parking strategy,2009,10.1115/IMECE2008-66536,G,False,,https://doi.org/10.1115/IMECE2008-66536
+A0222,Steering nonholonomic systems using sinusoids,1990,,G,True,III,https://www.scopus.com/pages/publications/0025557975?origin=resultslist
+A0223,Continuous curvature trajectory design and feedforward control for parking a car,2007,10.1109/TCST.2006.890289,S,True,IV.A,https://doi.org/10.1109/TCST.2006.890289
+A0225,A human-like decision intelligence for obstacle avoidance in autonomous vehicle parking,2022,10.1007/s10489-021-02653-3,K,True,VI,https://doi.org/10.1007/s10489-021-02653-3
+A0226,"Real time localization, path planning and motion control for autonomous parking in cluttered environment with narrow passages",2012,10.1109/ITSC.2012.6338723,S,False,,https://doi.org/10.1109/ITSC.2012.6338723
+A0227,Trajectory optimization for Car-Like Vehicles in Structured and Semi-Structured Environments∗,2018,10.1109/IVS.2018.8500373,O,False,,https://doi.org/10.1109/IVS.2018.8500373
+A0228,Maneuver segmentation for autonomous parking based on ensemble learning,2015,10.1109/IJCNN.2015.7280546,L,False,,https://doi.org/10.1109/IJCNN.2015.7280546
+A0229,A navigation-field-based semi-autonomous nonholonomic vehicle-parking assistant,2009,10.1109/TVT.2008.928643,F,True,VII.A,https://doi.org/10.1109/TVT.2008.928643
+A0230,An Automated Parallel Parking Strategy Using Reach Control Theory,2017,10.1016/j.ifacol.2017.08.1699,F,True,VII.B,https://doi.org/10.1016/j.ifacol.2017.08.1699
+A0231,Fast Planning and Tracking of Complex Autonomous Parking Maneuvers With Optimal Control and Pseudo-Neural Networks,2023,10.1109/ACCESS.2023.3330431,O,True,V.B,https://doi.org/10.1109/ACCESS.2023.3330431
+A0232,Motion planning through symbols and lattices,2004,10.1109/robot.2004.1308878,S,False,,https://doi.org/10.1109/robot.2004.1308878
+A0234,An odometry free automatic perpendicular parking strategy for a light urban vehicle based on a low resolution lidar,2019,10.1109/ITSC.2019.8916916,F,False,,https://doi.org/10.1109/ITSC.2019.8916916
+A0235,Autonomous parallel parking of a nonholonomic vehicle,1996,,G,False,,https://www.scopus.com/pages/publications/0030421625?origin=resultslist
+A0236,Motion generation and control for parking an autonomous vehicle,1996,,G,True,III,https://www.scopus.com/pages/publications/0029695653?origin=resultslist
+A0237,Automatic parallel parking and returning to traffic maneuvers,1997,,G,False,,https://www.scopus.com/pages/publications/0031360991?origin=resultslist
+A0238,Perfect parallel parking via pontryagin's principle,1994,10.1115/1.2899271,G,False,,https://doi.org/10.1115/1.2899271
+A0239,Parking a car using Bayesian Programming,2002,10.1109/ICARCV.2002.1238512,K,False,,https://doi.org/10.1109/ICARCV.2002.1238512
+A0240,Path planning for a parking assistance system: Implementation and experimentation,2005,,S,False,,https://www.scopus.com/pages/publications/84855581726?origin=resultslist
+A0241,Autonomous parking using a sensor based approach,2016,10.1109/ITSC.2016.7795556,F,True,VII.B,https://doi.org/10.1109/ITSC.2016.7795556
+A0242,Automatic Perpendicular and Diagonal Unparking Using a Multi-Sensor-Based Control Approach,2018,10.1109/ICARCV.2018.8581237,O,False,,https://doi.org/10.1109/ICARCV.2018.8581237
+A0243,Multisensor-Based Predictive Control for Autonomous Parking,2022,10.1109/TRO.2021.3091285,O,True,V.A,https://doi.org/10.1109/TRO.2021.3091285
+A0244,Research on automatic parking system based on linear quadratic regulator,2022,10.1108/EC-02-2021-0115,G,False,,https://doi.org/10.1108/EC-02-2021-0115
+A0245,A novel path planning methodology for automated valet parking based on directional graph search and geometry curve,2020,10.1016/j.robot.2020.103606,S,True,IV.C,https://doi.org/10.1016/j.robot.2020.103606
+A0246,Hierarchical Control of Trajectory Planning and Trajectory Tracking for Autonomous Parallel Parking,2021,10.1109/ACCESS.2021.3093930,O,False,,https://doi.org/10.1109/ACCESS.2021.3093930
+A0247,A Linear Collision Avoidance Constraint Method for Automated Parking Trajectory Optimization Using Vehicle Geometric Analysis,2025,10.1109/ICAISISAS64483.2025.11051549,O,False,,https://doi.org/10.1109/ICAISISAS64483.2025.11051549
+A0248,Time-optimal global trajectory planning for autonomous valet parking: An improved hybrid A-star algorithm-based optimization control approach,2025,10.1177/17298806251330431,O,False,,https://doi.org/10.1177/17298806251330431
+A0249,Modified trajectory shaping guidance for autonomous parallel parking,2010,10.1109/RAMECH.2010.5513151,F,False,,https://doi.org/10.1109/RAMECH.2010.5513151
+A0250,Optimal paths for a car that goes both forwards and backwards,1990,10.2140/pjm.1990.145.367,G,True,III,https://doi.org/10.2140/pjm.1990.145.367
+A0251,Path Planning Method for Automatic Parking Based on Hybrid A* ,2023,10.1007/978-981-99-0479-2_70,S,False,,https://doi.org/10.1007/978-981-99-0479-2_70
+A0252,Automatic Parking Trajectory Planning Based on Warm Start Nonlinear Dynamic Optimization,2025,10.3390/s25010112,O,False,,https://doi.org/10.3390/s25010112
+A0253,On the design of deformable input- / state-lattice graphs,2010,10.1109/ROBOT.2010.5509350,S,True,IV.A,https://doi.org/10.1109/ROBOT.2010.5509350
+A0254,Integrated online trajectory planning and optimization in distinctive topologies,2017,10.1016/j.robot.2016.11.007,S,True,IV.C,https://doi.org/10.1016/j.robot.2016.11.007
+A0255,Online Motion Planning based on Nonlinear Model Predictive Control with Non-Euclidean Rotation Groups,2021,10.23919/ECC54610.2021.9654872,O,True,V.C,https://doi.org/10.23919/ECC54610.2021.9654872
+A0256,A dynamic programming approach for nonholonomic vehicle maneuvering in tight environments,2016,10.1109/IVS.2016.7535379,S,False,,https://doi.org/10.1109/IVS.2016.7535379
+A0257,On-line path planning for an autonomous vehicle in an obstacle filled environment,2008,10.1109/CDC.2008.4739412,O,False,,https://doi.org/10.1109/CDC.2008.4739412
+A0258,Automated valet parking and charging for e-mobility,2016,10.1109/IVS.2016.7535380,S,False,,https://doi.org/10.1109/IVS.2016.7535380
+A0259,A new method of clothoid-based path planning algorithm for narrow perpendicular parking spaces,2019,10.1145/3314493.3314512,G,False,,https://doi.org/10.1145/3314493.3314512
+A0260,Autonomous Parking of Vehicle Fleet in Tight Environments,2020,10.23919/ACC45564.2020.9147671,O,True,V.C,https://doi.org/10.23919/ACC45564.2020.9147671
+A0261,VD-E2E: A hybrid reinforcement learning approach integrating vehicle-drone perception for end-to-end automated parking,2026,10.1016/j.trc.2026.105826,L,True,VIII.D,https://doi.org/10.1016/j.trc.2026.105826
+A0262,Autonomous Parking Trajectory Planning with Tiny Passages: A Combination of Multistage Hybrid A-Star Algorithm and Numerical Optimal Control,2021,10.1109/ACCESS.2021.3098676,S,False,,https://doi.org/10.1109/ACCESS.2021.3098676
+A0263,A bilevel optimal motion planning (BOMP) model with application to autonomous parking,2019,10.1007/s41315-019-00109-z,O,True,V.A,https://doi.org/10.1007/s41315-019-00109-z
+A0264,A Research on Path Generating and Tracking Algorithm for Auto Valet Parking System Based on Improved Sensor Performance,2022,10.1007/s42835-021-00983-3,G,False,,https://doi.org/10.1007/s42835-021-00983-3
+A0266,"Development, Analysis, and Real-life Benchmarking of RRT-based Path Planning Algorithms for Automated Valet Parking",2021,10.1109/ITSC48978.2021.9564413,S,True,IV.C,https://doi.org/10.1109/ITSC48978.2021.9564413
+A0267,Randomized motion planning for car-like robots with C-PRM,2001,,S,True,IV.A,https://www.scopus.com/pages/publications/0035560057?origin=resultslist
+A0268,Laser-based SLAM automatic parallel parking path planning and tracking for passenger vehicle,2019,10.1049/iet-its.2019.0049,O,False,,https://doi.org/10.1049/iet-its.2019.0049
+A0269,Data efficient reinforcement learning for integrated lateral planning and control in automated parking system,2020,10.3390/s20247297,L,True,VIII.B,https://doi.org/10.3390/s20247297
+A0270,Time-Optimized Online Planning For Parallel Parking With Nonlinear Optimization and Improved Monte Carlo Tree Search,2022,10.1109/LRA.2021.3139950,L,True,VIII.C,https://doi.org/10.1109/LRA.2021.3139950
+A0271,"Parallel, Angular and Perpendicular Parking for Self-Driving Cars using Deep Reinforcement Learning",2022,10.1109/ICARSC55462.2022.9784800,L,False,,https://doi.org/10.1109/ICARSC55462.2022.9784800
+A0272,Adaptive Path Planning for Skill-Based Personalization in Parking Maneuvers,2025,10.1109/IV64158.2025.11097791,S,False,,https://doi.org/10.1109/IV64158.2025.11097791
+A0273,Secondary parallel automatic parking of endpoint regionalization based on genetic algorithm,2019,10.1007/s10586-018-1809-8,O,False,,https://doi.org/10.1007/s10586-018-1809-8
+A0274,Hierarchical optimal planning and real-time tracking of parking trajectories based on risk field,2025,10.1016/j.conengprac.2025.106423,O,True,V.A,https://doi.org/10.1016/j.conengprac.2025.106423
+A0275,A Successive Linearization in Feasible Set Algorithm for Vehicle Motion Planning in Unstructured and Low-Speed Scenarios,2022,10.1109/TITS.2020.3041075,O,False,,https://doi.org/10.1109/TITS.2020.3041075
+A0276,Guidance control for parallel parking tasks,2020,10.1109/JAS.2019.1911855,K,True,VI,https://doi.org/10.1109/JAS.2019.1911855
+A0277,Design and development of a novel autonomous scaled multiwheeled vehicle,2022,10.1017/S0263574721001223,F,False,,https://doi.org/10.1017/S0263574721001223
+A0278,Path Planning and Tracking Control for Parking via Soft Actor-Critic Under Non-Ideal Scenarios,2024,10.1109/JAS.2023.123975,L,True,VIII.B,https://doi.org/10.1109/JAS.2023.123975
+A0279,Parking Trajectory Planning Using Multiresolution State Roadmaps,2017,10.1109/TIV.2017.2769882,S,True,IV.A,https://doi.org/10.1109/TIV.2017.2769882
+A0280,User Preference-Aware and Efficient Trajectory Planning for Autonomous Parking with Hybrid A∗ and Nonlinear Optimization,2024,10.1109/ITSC58415.2024.10919710,S,False,,https://doi.org/10.1109/ITSC58415.2024.10919710
+A0281,Multimodal Classification Network Guided Trajectory Planning for 4WIS Autonomous Parking Considering Obstacle Attributes,2026,10.1109/JIOT.2026.3678248,S,True,IV.A,https://doi.org/10.1109/JIOT.2026.3678248
+A0283,A Point-to-Ray Framework for Generating Smooth Parallel Parking Maneuvers,2018,10.1109/LRA.2018.2795655,G,True,III,https://doi.org/10.1109/LRA.2018.2795655
+A0284,Developing an Autonomous Valet Parking System in Simulated Environment,2021,10.1109/SAMI50585.2021.9378642,S,False,,https://doi.org/10.1109/SAMI50585.2021.9378642
+A0286,Path Planning for Automobile Urban Parking Through Curve Parametrization and Genetic Algorithm Optimization,2022,10.1109/MMAR55195.2022.9874289,O,False,,https://doi.org/10.1109/MMAR55195.2022.9874289
+A0287,Accelerated RRT∗ and its evaluation on autonomous parking,2019,10.5220/0007679500860094,S,False,,https://doi.org/10.5220/0007679500860094
+A0288,Improving rapidly-exploring random trees algorithm for automated parking in real-world scenarios,2026,10.1080/15472450.2025.2548297,S,True,IV.C,https://doi.org/10.1080/15472450.2025.2548297
+A0289,Geometric path planning for automatic parallel parking in tiny spots,2012,10.3182/20120912-3-BG-2031.00008,G,False,,https://doi.org/10.3182/20120912-3-BG-2031.00008
+A0290,Geometric continuous-curvature path planning for automatic parallel parking,2013,10.1109/ICNSC.2013.6548775,G,False,,https://doi.org/10.1109/ICNSC.2013.6548775
+A0291,Automatic parallel parking with geometric continuous-curvature path planning,2014,10.1109/IVS.2014.6856443,G,False,,https://doi.org/10.1109/IVS.2014.6856443
+A0292,Automatic parallel parking in tiny spots: Path planning and control,2015,10.1109/TITS.2014.2335054,G,True,III,https://doi.org/10.1109/TITS.2014.2335054
+A0293,Development of advanced parking assistance system,2003,10.1109/TIE.2002.807690,G,True,III,https://doi.org/10.1109/TIE.2002.807690
+A0294,A geometric algorithm to compute time-optimal trajectories for a bidirectional steered robot,2009,10.1109/TRO.2009.2015610,G,True,III,https://doi.org/10.1109/TRO.2009.2015610
+A0295,Application of localization system to WMR path planning and parking control,2009,10.1109/AIM.2009.5229830,O,False,,https://doi.org/10.1109/AIM.2009.5229830
+A0296,The design of an autonomous parallel parking neuro-fuzzy controller for a car-like mobile robot,2010,,L,False,,https://www.scopus.com/pages/publications/78649294535?origin=resultslist
+A0297,Automatic parking based on a bird's eye view vision system,2014,10.1155/2014/847406,G,False,,https://doi.org/10.1155/2014/847406
+A0298,A two-stage RRT path planner for automated parking,2017,10.1109/COASE.2017.8256153,S,True,IV.C,https://doi.org/10.1109/COASE.2017.8256153
+A0299,Path planning algorithm for automatic parallel parking from arbitrary initial angle,2018,10.1109/ISCID.2017.115,G,False,,https://doi.org/10.1109/ISCID.2017.115
+A0300,Motion Planning and Model Predictive Control for Automated Tractor-Trailer Hitching Maneuver,2022,10.1109/CCTA49430.2022.9966181,S,False,,https://doi.org/10.1109/CCTA49430.2022.9966181
+A0301,Risk-Aware Fast Trajectory Planner for Uncertain Environments Based on Probabilistic Surrogate Reliability and Risk Contours,2022,10.1109/LRA.2022.3219027,O,True,V.A,https://doi.org/10.1109/LRA.2022.3219027
+A0302,Automatic parking trajectory planning based on random sampling and nonlinear optimization,2023,10.1016/j.jfranklin.2023.06.037,S,False,,https://doi.org/10.1016/j.jfranklin.2023.06.037
+A0303,Hierarchical Planning for Autonomous Parking in Dynamic Environments,2024,10.1109/TCST.2024.3367468,S,False,,https://doi.org/10.1109/TCST.2024.3367468
+A0304,Trajectory Planning in Narrow Environments by Integrating Enhanced Target-Tree and Hybrid A* for Automated Parking Systems,2026,10.1109/TITS.2025.3642158,S,False,,https://doi.org/10.1109/TITS.2025.3642158
+A0305,Visibility State Space Guided Path Planning for Human-Like Parking of Nonholonomic Mobile Robots,2026,10.1109/TCDS.2025.3648720,S,False,,https://doi.org/10.1109/TCDS.2025.3648720
+A0306,Research and implementation of auto parking system based on ultrasonic sensors,2017,10.1109/ICAMSE.2016.7840267,K,False,,https://doi.org/10.1109/ICAMSE.2016.7840267
+A0307,Optimal control problem of multi-vehicle cooperative autonomous parking trajectory planning in a connected vehicle environment,2019,10.1049/iet-its.2019.0119,O,True,V.C,https://doi.org/10.1049/iet-its.2019.0119
+A0308,Research on Automatic Vertical Parking Path-Planning Algorithms for Narrow Parking Spaces,2023,10.3390/electronics12204203,O,False,,https://doi.org/10.3390/electronics12204203
+A0309,A two-stages path planning algorithm for Autonomous parking,2024,10.1109/YAC63405.2024.10598662,S,False,,https://doi.org/10.1109/YAC63405.2024.10598662
+A0310,Integration of multiple constraint-treating approaches for uncertain automatic parking path optimization utilizing competition and cooperation-driven differential evolution,2026,10.1016/j.engappai.2026.114645,O,False,,https://doi.org/10.1016/j.engappai.2026.114645
+A0311,An Efficient Optimization-Based Framework for Trajectory Planning with Enhanced Hybrid A* and A Modified Travel Corridor Generation Strategy,2025,10.1007/s12239-025-00228-6,S,False,,https://doi.org/10.1007/s12239-025-00228-6
+A0312,Vision-guided automatic parking for smart car,2000,,G,True,III,https://www.scopus.com/pages/publications/0034479043?origin=resultslist
+A0313,Duplex motion planning strategy for automatic manoeuvre of vehicle in complex environment,2001,10.1109/ITSC.2001.948671,G,False,,https://doi.org/10.1109/ITSC.2001.948671
+A0315,HRL-KCAP: Hierarchical Reinforcement Learning With Kinematic Constraints for Adaptive Parking,2026,10.1109/TIE.2025.3625305,L,True,VIII.B,https://doi.org/10.1109/TIE.2025.3625305
+A0316,Optimal Parking Path Planning and Parking Space Selection Based on the Entropy Power Method and Bayesian Network: A Case Study in an Indoor Parking Lot,2023,10.3390/su15118450,G,False,,https://doi.org/10.3390/su15118450
+A0317,Model Predictive Path Planning for Autonomous Parking Based on Projected C-Space,2021,10.1109/ITSC48978.2021.9564599,O,False,,https://doi.org/10.1109/ITSC48978.2021.9564599
+A0318,Garage parking planning and control of car-like robot using a real time optimization method,2005,,O,False,,https://www.scopus.com/pages/publications/33746605306?origin=resultslist
+A0319,Real-time collision-free motion planning of a mobile robot using a neural dynamics-based approach,2003,10.1109/TNN.2003.820618,F,True,VII.A,https://doi.org/10.1109/TNN.2003.820618
+A0320,Smooth path planning for autonomous parking system,2017,10.1109/IVS.2017.7995715,G,True,III,https://doi.org/10.1109/IVS.2017.7995715
+A0321,Towards Autonomous Parking using Vision-only Sensors,2021,10.1109/IROS51168.2021.9636106,G,False,,https://doi.org/10.1109/IROS51168.2021.9636106
+A0322,Automatic Parking Path Planning of Tracked Vehicle Based on Improved A∗ and DWA Algorithms,2023,10.1109/TTE.2022.3199255,S,False,,https://doi.org/10.1109/TTE.2022.3199255
+A0323,E2E Parking: Autonomous Parking by the End-to-end Neural Network on the CARLA Simulator,2024,10.1109/IV55156.2024.10588551,L,False,,https://doi.org/10.1109/IV55156.2024.10588551
+A0324,Sobol sequence RRT* and numerical optimal joint algorithm-based automatic parking trajectory planning of four-wheel steering vehicles,2025,10.1016/j.robot.2024.104909,S,False,,https://doi.org/10.1016/j.robot.2024.104909
+A0325,Artificial Reference-Based Terminal-Free NMPC for Autonomous Parking Among Irregularly Placed Vehicles,2026,10.1109/TASE.2026.3680207,O,True,V.C,https://doi.org/10.1109/TASE.2026.3680207
+A0326,Recursive Path Planning Using Reduced States for Car-Like Vehicles on Grid Maps,2015,10.1109/TITS.2015.2422991,S,False,,https://doi.org/10.1109/TITS.2015.2422991
+A0327,Path planning optimization for driverless vehicle in parallel parking integrating radial basis function neural network,2021,10.3390/app11178178,L,False,,https://doi.org/10.3390/app11178178
+A0328,Hierarchical Trajectory Planning for Narrow-Space Automated Parking with Deep Reinforcement Learning: A Federated Learning Scheme,2023,10.3390/s23084087,L,True,VIII.C,https://doi.org/10.3390/s23084087
+A0330,A Motion Planning Method Addressing Arbitrary Lots for Autonomous Parking Vehicle,2019,10.1109/ITSC.2019.8916913,S,False,,https://doi.org/10.1109/ITSC.2019.8916913
+A0331,A unified optimal planner for autonomous parking vehicle,2019,10.1007/s11768-019-9121-6,O,False,,https://doi.org/10.1007/s11768-019-9121-6
+A0332,A novel parking control algorithm for a car-like mobile robot,2012,10.1109/ICNSC.2012.6204948,G,False,,https://doi.org/10.1109/ICNSC.2012.6204948
+A0333,A Practical Study of Time-Elastic-Band Planning Method for Driverless Vehicle for Auto-parking,2018,10.1109/ICoIAS.2018.8494025,S,False,,https://doi.org/10.1109/ICoIAS.2018.8494025
+A0334,Autonomous Parking Using Optimization-Based Collision Avoidance,2018,10.1109/CDC.2018.8619433,O,False,,https://doi.org/10.1109/CDC.2018.8619433
+A0335,Reinforcement learning-based end-to-end parking for automatic parking system,2019,10.3390/s19183996,L,False,,https://doi.org/10.3390/s19183996
+A0336,Reinforcement Learning-Based Motion Planning for Automatic Parking System,2020,10.1109/ACCESS.2020.3017770,L,False,,https://doi.org/10.1109/ACCESS.2020.3017770
+A0337,Trajectory planning and tracking control for autonomous parallel parking of a non-holonomic vehicle,2020,10.1177/0020294020944961,G,False,,https://doi.org/10.1177/0020294020944961
+A0338,A guaranteed collision-free trajectory planning method for autonomous parking,2021,10.1049/itr2.12028,O,True,V.A,https://doi.org/10.1049/itr2.12028
+A0339,Optimization-Based Collision Avoidance,2021,10.1109/TCST.2019.2949540,O,True,V.A,https://doi.org/10.1109/TCST.2019.2949540
+A0340,"Research on multi-directional automatic parking of Ackerman car model such as vertical parking, parallel parking and oblique parking",2022,10.1109/CEI57409.2022.9950171,G,False,,https://doi.org/10.1109/CEI57409.2022.9950171
+A0341,Research on Path Planning and Tracking Control of Automatic Parking System,2022,10.3390/wevj13010014,G,False,,https://doi.org/10.3390/wevj13010014
+A0342,Fuzzy Goal Programming Algorithm for Multi-Objective Trajectory Optimal Parking of Autonomous Vehicles,2024,10.1109/TIV.2023.3311536,O,False,,https://doi.org/10.1109/TIV.2023.3311536
+A0343,Automatic parking trajectory planning in narrow spaces based on Hybrid A* and NMPC,2025,10.1038/s41598-025-85541-x,O,False,,https://doi.org/10.1038/s41598-025-85541-x
+A0344,Parallel Parking Path Planning and Trajectory Tracking in Narrow Environments for Autonomous Unmanned Vehicles,2025,10.1002/oca.3256,O,False,,https://doi.org/10.1002/oca.3256
+A0345,Enhanced Automated Valet Parking System Utilizing High-Definition Mapping and Loop Closure Detection,2026,10.1109/TITS.2025.3552400,K,False,,https://doi.org/10.1109/TITS.2025.3552400
+A0346,Fuzzy Parallel Parking Control of Autonomous Ground Vehicles in Tight Spaces,2003,,K,False,,https://www.scopus.com/pages/publications/0344666414?origin=resultslist
+A0347,Robust automatic parallel parking in tight spaces via fuzzy logic,2005,10.1016/j.robot.2005.01.002,K,True,VI,https://doi.org/10.1016/j.robot.2005.01.002
+A0350,Nonlinear MPC on Parallel Parking for Autonomous Vehicles Under State-Dependent Switching,2025,10.1109/TASE.2024.3443848,O,False,,https://doi.org/10.1109/TASE.2024.3443848
+A0351,RRT based path planning for autonomous parking of vehicle,2018,10.1109/DDCLS.2018.8515940,S,False,,https://doi.org/10.1109/DDCLS.2018.8515940
+A0352,Speeding Up Path Planning via Reinforcement Learning in MCTS for Automated Parking,2024,10.1109/IROS58592.2024.10802417,L,True,VIII.C,https://doi.org/10.1109/IROS58592.2024.10802417
+A0353,A new geometry-based secondary path planning for automatic parking,2020,10.1177/1729881420930575,G,True,III,https://doi.org/10.1177/1729881420930575
+A0354,Trajectory Planner and Motion Control Solution for Automated Valet Parking Function,2020,10.1109/ICRAE50850.2020.9310803,S,False,,https://doi.org/10.1109/ICRAE50850.2020.9310803
+A0355,Autonomous Driving Trajectory Optimization with Dual-Loop Iterative Anchoring Path Smoothing and Piecewise-Jerk Speed Optimization,2021,10.1109/LRA.2020.3045925,O,True,V.B,https://doi.org/10.1109/LRA.2020.3045925
+A0356,A fast motion planning algorithm for car parking based on static optimization,2013,10.1109/IROS.2013.6696692,O,False,,https://doi.org/10.1109/IROS.2013.6696692
+A0357,Fast optimization based motion planning and path-tracking control for car parking,2013,10.3182/20130904-3-FR-2041.00042,O,False,,https://doi.org/10.3182/20130904-3-FR-2041.00042
+A0359,Optimisation based path planning for car parking in narrow environments,2016,10.1016/j.robot.2016.02.004,O,True,V.C,https://doi.org/10.1016/j.robot.2016.02.004
+A0360,A Reverse Planning Method of Autonomous Parking Path,2020,10.1109/ACIRS49895.2020.9162616,S,False,,https://doi.org/10.1109/ACIRS49895.2020.9162616
+A0362,Geometric path planning and tracking control with bounded steering angle for the parking problem of automatic vehicles,2018,10.1063/1.5082132,G,False,,https://doi.org/10.1063/1.5082132
+A0364,Pedestrian-aware end-to-end autonomous parking via coupling-regulated multi-task learning,2026,10.1016/j.knosys.2026.116404,L,True,VIII.D,https://doi.org/10.1016/j.knosys.2026.116404
+A0365,Autonomous parking control for intelligent vehicles based on a novel algorithm,2017,10.1016/S1005-8885(17)60223-1,G,False,,https://doi.org/10.1016/S1005-8885(17)60223-1
+A0367,Development of auto-parking and collision avoidance algorithms on car type autonomous mobile robots,2020,10.1016/j.ifacol.2020.06.095,O,False,,https://doi.org/10.1016/j.ifacol.2020.06.095
+A0368,Lyapunov-based Reinforcement Learning Using Koopman Operators for Automated Vehicle Parking,2024,10.1016/j.ifacol.2024.12.015,L,True,VIII.B,https://doi.org/10.1016/j.ifacol.2024.12.015
+A0369,High-performance collision avoidance parallel parking strategy of the autonomous vehicle,2026,10.1016/j.fmre.2024.04.024,G,False,,https://doi.org/10.1016/j.fmre.2024.04.024
+A0370,Multi-objective dynamic optimization for automatic parallel parking,2005,10.1007/11556985_66,F,False,,https://doi.org/10.1007/11556985_66
+A0371,An autonomous parking algorithm based on A-star algorithm correction and MPC path tracking,2022,10.1117/12.2631818,G,False,,https://doi.org/10.1117/12.2631818
+A0372,Research on the Parking Planning Algorithm Based on DDPG and TD3,2022,10.1117/12.2640901,L,False,,https://doi.org/10.1117/12.2640901
+A0373,Parking Curve Optimization for Oblique Slots in Multi-Obstacle Environment,2023,10.1117/12.2689754,G,False,,https://doi.org/10.1117/12.2689754
+A0374,Research on Parallel Parking Path Planning Based on the G-PSOA,2023,10.1117/12.2689900,O,False,,https://doi.org/10.1117/12.2689900
+A0375,Parking path planning of autonomous vehicle based on B-spline curve,2024,10.1117/12.3014949,O,False,,https://doi.org/10.1117/12.3014949
+A0376,Three-stage vertical parking path planning for Low-intelligence vehicles in standardized garages,2024,10.1117/12.3054568,G,False,,https://doi.org/10.1117/12.3054568
+A0378,Sensor-guided parking system for a carlike robot,1998,10.1117/12.317470,G,True,III,https://doi.org/10.1117/12.317470
+A0379,Vision-based parking control system for docking to recharge an agricultural electric vehicle,2025,10.37221/eaef.18.3_186,G,False,,https://doi.org/10.37221/eaef.18.3_186
+A0383,Path planning and control of a mobile base with nonholonomic constraints,1994,10.1017/S0263574700016878,G,False,,https://doi.org/10.1017/S0263574700016878
+A0384,Neural networks for truck backer-upper control system,1995,,L,False,,https://www.scopus.com/pages/publications/0029475334?origin=resultslist
+A0385,"Range sensor based outdoor vehicle Navigation, collision avoidance and parallel parking",1995,10.1007/BF00735432,G,False,,https://doi.org/10.1007/BF00735432
+A0386,Skill-based vehicle guidance by use of artificial neural networks,1996,10.1016/0378-4754(95)00076-3,L,False,,https://doi.org/10.1016/0378-4754(95)00076-3
+A0387,Neural and fuzzy approaches to vision-based parking control,1996,10.1016/0967-0661(96)00176-1,L,False,,https://doi.org/10.1016/0967-0661(96)00176-1
+A0388,Autonomous vehicle parallel parking design using function fitting approaches,1998,10.1017/S0263574798000496,G,False,,https://doi.org/10.1017/S0263574798000496
+A0389,Steering and velocity commands for parking assistance,2004,,G,False,,https://www.scopus.com/pages/publications/10444241861?origin=resultslist
+A0390,"Research on Vertical Parking Path Planning Based on Circular Arcs, Straight Lines, and Multi-Objective Evaluation Function",2025,10.3390/wevj16030152,O,False,,https://doi.org/10.3390/wevj16030152
+A0391,Autonomous parking method based on improved A* algorithm and model predictive control,2025,10.1007/s11071-024-10456-7,S,False,,https://doi.org/10.1007/s11071-024-10456-7
+A0392,Double Q-Learning for a Simple Parking Problem: Propositions of Reward Functions and State Representations,2025,10.5220/0013302100003890,L,False,,https://doi.org/10.5220/0013302100003890
+A0393,Applying Reinforcement Learning for AMR’s Docking and Obstacle Avoidance Behavior Control,2025,10.3390/app15073773,L,False,,https://doi.org/10.3390/app15073773
+A0394,Learning Visual Servoing for Nonholonomic Mobile Robots with Uncalibrated Cameras,2025,10.1145/3672608.3707772,L,False,,https://doi.org/10.1145/3672608.3707772
+A0395,Deep Reinforcement Learning and Imitation Learning for Autonomous Parking Simulation,2025,10.3390/electronics14101992,L,False,,https://doi.org/10.3390/electronics14101992
+A0396,Design of Deep-reinforcement-learning-based Automatic Vehicle Parking Algorithm,2025,10.18494/SAM5272,L,False,,https://doi.org/10.18494/SAM5272
+A0397,Improved Directional Mutation Moth–Flame Optimization Algorithm via Gene Modification for Automatic Reverse Parking Trajectory Optimization,2025,10.3390/a18060299,O,False,,https://doi.org/10.3390/a18060299
+A0398,Dynamic Objective MPC for Motion Planning of Seamless Docking Maneuvers,2025,10.1109/IV64158.2025.11097771,O,False,,https://doi.org/10.1109/IV64158.2025.11097771
+A0399,Graph-based Path Planning with Dynamic Obstacle Avoidance for Autonomous Parking,2025,10.1109/IV64158.2025.11097823,S,False,,https://doi.org/10.1109/IV64158.2025.11097823
+A0400,Automated Parking Trajectory Generation Using Deep Reinforcement Learning,2025,10.1109/ICCEA65460.2025.11103087,L,False,,https://doi.org/10.1109/ICCEA65460.2025.11103087
+A0401,Differential Dynamic Programming with Stagewise Equality and Inequality Constraints Using Interior Point Method,2025,10.23919/ACC63710.2025.11108083,O,False,,https://doi.org/10.23919/ACC63710.2025.11108083
+A0402,A Kinematics-Constrained Grid-Based Path Planning Algorithm for Autonomous Parking,2025,10.3390/app152011138,S,False,,https://doi.org/10.3390/app152011138
+A0403,Comprehensive training and evaluation of autonomous vehicles using simulation-based reinforcement learning,2026,10.1007/s11334-025-00621-5,L,False,,https://doi.org/10.1007/s11334-025-00621-5
+A0404,Vertical Parking Path Planning Method Based on Improved Hybrid A* Algorithm and Geometric Curve,2026,10.1007/s12239-026-00407-z,G,False,,https://doi.org/10.1007/s12239-026-00407-z
+A0405,Lightweight Machine Learning for Real-Time Gear Change Prediction in Autonomous Parking,2026,10.14569/IJACSA.2026.0170189,L,False,,https://doi.org/10.14569/IJACSA.2026.0170189
+A0406,An Efficient Improved Bidirectional Hybrid A* Algorithm for Autonomous Parking in Narrow Parking Slots,2026,10.3390/app16041897,S,False,,https://doi.org/10.3390/app16041897
+A0407,Research on Hierarchical Motion Control of Automatic Parking Based on Variable Radius Reeds-Shepp Method,2026,10.1007/s42154-025-00400-9,O,True,V.B,https://doi.org/10.1007/s42154-025-00400-9
+A0408,A hierarchical RRT-DWA planner for autonomous parking in dynamic environments,2026,10.24425/bpasts.2026.158296,S,False,,https://doi.org/10.24425/bpasts.2026.158296
+A0409,Improved Immune Moth–Flame Algorithm for Intelligent Vehicle Parking Path Optimization,2026,10.3390/biomimetics11040245,O,False,,https://doi.org/10.3390/biomimetics11040245
+A0410,Two-step path planning for vertical parking in narrow non-ideal scenarios based on predefined path pattern and numerical optimization,2026,10.1017/S0263574726103324,O,False,,https://doi.org/10.1017/S0263574726103324
+A0411,A Hierarchical NMPC and TD3-Based Framework for Seamless Cruise-to-Park Automated Valet Parking,2026,10.3390/s26113409,L,False,,https://doi.org/10.3390/s26113409
+A0412,Impact of Reward Design on Reinforcement Learning Performance for Autonomous Parking Agents,2026,10.1109/MIPRO70003.2026.11591836,L,False,,https://doi.org/10.1109/MIPRO70003.2026.11591836
+A0413,SmartGridDrive: an integrated adaptive Q-learning framework for precision self-parking and reverse navigation in dynamic grid environments—a proof-of-concept study,2026,10.1038/s41598-026-53730-x,L,False,,https://doi.org/10.1038/s41598-026-53730-x
+A0414,Goal-Conditioned Reinforcement Learning Approach for Autonomous Parking in Complex Environments,2025,10.1109/ICAIIC64266.2025.10920799,L,False,,https://doi.org/10.1109/ICAIIC64266.2025.10920799
+A0415,HCAD-Net: end-to-end parking network with historical context and attention-based dual-decoder,2026,10.1088/2631-8695/ae9a3d,L,True,VIII.D,https://doi.org/10.1088/2631-8695/ae9a3d
+A0416,Parking Motion Planning and Control of a Car-Like Robot Using a Fuzzy Neural Network,1995,10.20965/jrm.1995.p0052,L,False,,https://doi.org/10.20965/jrm.1995.p0052
+A0417,Autonomous parking control design for car-like mobile robot by using ultrasonic and infrared sensors,2006,10.1007/11780519_43,K,False,,https://doi.org/10.1007/11780519_43
+A0418,Path planning and tracking control for an automatic parking assist system,2008,10.1007/978-3-540-78317-6_18,G,False,,https://doi.org/10.1007/978-3-540-78317-6_18
+A0419,Automatic design of fuzzy controllers for car-like autonomous robots,2004,10.1109/TFUZZ.2004.832532,L,True,VIII.A,https://doi.org/10.1109/TFUZZ.2004.832532
+A0420,A new concept on automatic parking of an electric vehicle,2002,,G,False,,https://www.scopus.com/pages/publications/4944225400?origin=resultslist
+A0421,Development of auto-parking system for 4-wheeled automobiles: Theory and experiments,2004,10.1016/S1474-6670(17)31347-2,F,False,,https://doi.org/10.1016/S1474-6670(17)31347-2
+A0422,Valet parking without a valet,2007,10.1109/IROS.2007.4399374,K,True,VI,https://doi.org/10.1109/IROS.2007.4399374
+A0423,Navigating car-like robots in unstructured environments using an obstacle sensitive cost function,2008,10.1109/IVS.2008.4621302,S,True,IV.B,https://doi.org/10.1109/IVS.2008.4621302
+A0424,Autonomous parallel parking of a car-like mobile robot by a neuro-fuzzy sensor-based controller,2009,10.1016/j.fss.2009.01.019,L,True,VIII.A,https://doi.org/10.1016/j.fss.2009.01.019
+A0425,Optimal paths in a constrained image plane for purely image-based parking,2008,10.1109/IROS.2008.4651050,G,False,,https://doi.org/10.1109/IROS.2008.4651050
+A0426,Curvature continuous path generation for autonomous vehicle using B-spline curves,2010,10.1016/j.cad.2009.12.007,O,True,V.B,https://doi.org/10.1016/j.cad.2009.12.007
+A0427,Switching control approach for stable navigation of mobile robots in unknown environments,2011,10.1016/j.rcim.2010.10.002,F,False,,https://doi.org/10.1016/j.rcim.2010.10.002
+A0428,Non-linear optimal controller design of vehicle with low speed operation based on data mining algorithm,2007,10.3390/wevj1010010,G,False,,https://doi.org/10.3390/wevj1010010
+A0429,Designing fuzzy controller and real time experimental studies on a nonholonomic robot,2009,10.3182/20090902-3-US-2007.0025,K,False,,https://doi.org/10.3182/20090902-3-US-2007.0025
+A0430,Development of a hierarchical driver aid for parallel parking using fuzzy biomimetic approach,2010,10.2498/cit.1001414,K,False,,https://doi.org/10.2498/cit.1001414
+A0431,Research on self-parking path planning algorithms,2011,10.1109/ICVES.2011.5983825,G,False,,https://doi.org/10.1109/ICVES.2011.5983825
+A0432,Application of fuzzy logic for autonomous bay parking of automobiles,2011,10.1007/s11633-011-0602-4,L,False,,https://doi.org/10.1007/s11633-011-0602-4
+A0433,Design of genetic algorithm-based parking system for an autonomous vehicle,2011,10.1007/978-3-642-26010-0_6,O,False,,https://doi.org/10.1007/978-3-642-26010-0_6
+A0434,A multiresolution approach for real-time motion planning under differential constraints,2013,10.1007/978-3-642-33926-4_71,S,False,,https://doi.org/10.1007/978-3-642-33926-4_71
+A0435,Calculation of optimal path for parallel car parking,2012,10.2478/v10244-012-0026-4,O,False,,https://doi.org/10.2478/v10244-012-0026-4
+A0436,Implementation of a Real-Time FPGA-Based Intelligent Parallel Parking System,2008,10.20965/jaciii.2008.p0348,K,False,,https://doi.org/10.20965/jaciii.2008.p0348
+A0437,Safe exploration of state and action spaces in reinforcement learning,2012,10.1613/jair.3761,L,True,VIII.B,https://doi.org/10.1613/jair.3761
+A0438,A Fuzzy Decision System for an Autonomous Car Parking,2012,10.1007/978-3-642-25755-1_13,K,False,,https://doi.org/10.1007/978-3-642-25755-1_13
+A0439,A practical and optimal path planning for autonomous parking using fast marching algorithm and support vector machine,2013,10.1587/transinf.E96.D.2795,S,False,,https://doi.org/10.1587/transinf.E96.D.2795
+A0440,A solution to the motion planning and control problem of a car-like robot via a single-layer perceptron,2014,10.1017/S0263574713000982,L,False,,https://doi.org/10.1017/S0263574713000982
+A0442,Automatic parallel parking and platooning to redistribute electric vehicles in a car-sharing application,2014,10.1109/IVS.2014.6856574,G,False,,https://doi.org/10.1109/IVS.2014.6856574
+A0443,Path planning and tracking for vehicle parallel parking based on preview BP neural network PID controller,2015,10.1007/s12209-015-2485-x,G,False,,https://doi.org/10.1007/s12209-015-2485-x
+A0444,Optimization Based Trajectory Planning of Parallel Parking with Multiple Constraints,2015,10.4271/2015-01-0320,O,False,,https://doi.org/10.4271/2015-01-0320
+A0445,Development of automated parallel parking system in small mobile vehicle,2015,,G,False,,https://www.scopus.com/pages/publications/84947093418?origin=resultslist
+A0446,The computer assisted parking of a bluetooth controlled car using fuzzy logic,2016,10.1007/978-3-319-18296-4_5,K,False,,https://doi.org/10.1007/978-3-319-18296-4_5
+A0447,Saturated feedback control for an automated parallel parking assist system,2014,10.1109/ICARCV.2014.7064368,F,True,VII.B,https://doi.org/10.1109/ICARCV.2014.7064368
+A0449,Practical global and local path planning algorithm for autonomous vehicles parking,2014,10.2493/jjspe.80.308,S,False,,https://doi.org/10.2493/jjspe.80.308
+A0450,Drive the drive: From discrete motion plans to smooth drivable trajectories,2014,10.3390/robotics3040400,O,False,,https://doi.org/10.3390/robotics3040400
+A0451,Automatic vehicle perpendicular parking design using saturated control,2015,10.1109/AEECT.2015.7360566,F,False,,https://doi.org/10.1109/AEECT.2015.7360566
+A0452,Automatic parallel parkinkg maneuver with geometric continuous-curvature and trajectory regenation,2016,10.20485/jsaeijae.7.avec14_107,G,False,,https://doi.org/10.20485/jsaeijae.7.avec14_107
+A0453,A new sequential hybrid control structure for car and tractor-trailer parallel parking,2003,10.1016/S1474-6670(17)33445-6,K,False,,https://doi.org/10.1016/S1474-6670(17)33445-6
+A0454,A machine learning approach for the segmentation of driving maneuvers and its application in autonomous parking,2017,10.1515/jaiscr-2017-0017,L,True,VIII.A,https://doi.org/10.1515/jaiscr-2017-0017
+A0455,Multi vehicle trajectory coordination for automated parking,2017,10.1109/IVS.2017.7995793,O,True,V.C,https://doi.org/10.1109/IVS.2017.7995793
+A0456,Motion planning under perception and control uncertainties with Space Exploration Guided Heuristic Search,2017,10.1109/IVS.2017.7995801,S,False,,https://doi.org/10.1109/IVS.2017.7995801
+A0457,Autonomous car parking system with various trajectories,2017,10.21533/pen.v5i3.127,K,False,,https://doi.org/10.21533/pen.v5i3.127
+A0458,Design and simulation of fuzzy logic controlled car parking assist system,2018,,K,False,,https://www.scopus.com/pages/publications/85048536621?origin=resultslist
+A0459,Laser-based control law for autonomous parallel and perpendicular parking,2018,10.1109/IRC.2018.00018,O,False,,https://doi.org/10.1109/IRC.2018.00018
+A0460,Interactive Car Parking Simulation Based on On-line Trajectory Optimization,2018,10.1007/978-3-319-91806-8_21,O,False,,https://doi.org/10.1007/978-3-319-91806-8_21
+A0461,An Intelligent Fuzzy based Hybrid Approach for Parallel Parking in Dynamic Environment,2018,10.1016/j.procs.2018.07.011,K,False,,https://doi.org/10.1016/j.procs.2018.07.011
+A0462,Study on an automatic parking method based on the sliding mode variable structure and fuzzy logical control,2018,10.3390/sym10100523,K,False,,https://doi.org/10.3390/sym10100523
+A0463,Continuous State-Action-Observation POMDPs for Trajectory Planning with Bayesian Optimisation,2018,10.1109/IROS.2018.8593850,S,True,IV.B,https://doi.org/10.1109/IROS.2018.8593850
+A0464,Evaluation and Transformation of Unrealizable Tasks for Robot Systems in Representation Space,2019,10.1109/ACCESS.2019.2923817,S,False,,https://doi.org/10.1109/ACCESS.2019.2923817
+A0465,AUTOPASS: Automated parking support system,1994,10.4271/941000,L,False,,https://doi.org/10.4271/941000
+A0466,Symmetry and motion primitives in model predictive control,2019,10.1007/s00498-019-00246-7,O,False,,https://doi.org/10.1007/s00498-019-00246-7
+A0467,Method of automatic parking of a car - Theoretical considerations and simulation studies,2019,10.14313/JAMRIS/4-2019/32,F,False,,https://doi.org/10.14313/JAMRIS/4-2019/32
+A0468,Creating rule-based agents for artificial general intelligence using association rules mining,2021,10.1007/s13042-020-01166-8,L,False,,https://doi.org/10.1007/s13042-020-01166-8
+A0469,Accelerated ADMM based Trajectory Optimization for Legged Locomotion with Coupled Rigid Body Dynamics,2020,10.23919/ACC45564.2020.9147887,O,False,,https://doi.org/10.23919/ACC45564.2020.9147887
+A0470,A practical path planning strategy for automatic parking in constrained parking space,2020,10.1007/978-981-13-9718-9_75,G,False,,https://doi.org/10.1007/978-981-13-9718-9_75
+A0471,Automatic Parking Control of Unmanned Vehicle Based on Switching Control Algorithm and Backstepping,2022,10.1109/TMECH.2020.3037215,F,True,VII.B,https://doi.org/10.1109/TMECH.2020.3037215
+A0473,Analysis and design of fuzzy-based manoeuvring model for mid-vehicle collision avoidance system,2021,10.1007/s12652-020-02737-x,K,False,,https://doi.org/10.1007/s12652-020-02737-x
+A0474,Multi-Sensor-based Predictive Control for Autonomous Parking in Presence of Pedestrians,2020,10.1109/ICARCV50220.2020.9305465,O,False,,https://doi.org/10.1109/ICARCV50220.2020.9305465
+A0475,Interior Point Differential Dynamic Programming,2021,10.1109/TCST.2021.3049416,O,True,V.B,https://doi.org/10.1109/TCST.2021.3049416
+A0476,Arbitrary Configuration Stabilization Control for Nonholonomic Vehicle With Input Saturation: A c-Nonholonomic Trajectory Approach,2022,10.1109/TIE.2021.3060674,F,False,,https://doi.org/10.1109/TIE.2021.3060674
+A0477,Multi-sensor information ensemble-based automatic parking system for vehicle parallel/nonparallel initial state,2021,10.3390/s21072261,G,False,,https://doi.org/10.3390/s21072261
+A0478,Integration of dimension-adaptive obstacle avoidance algorithm in fuzzy-based autonomous vehicle parking,2021,10.46300/9106.2021.15.40,K,False,,https://doi.org/10.46300/9106.2021.15.40
+A0479,An Automatic Parking Model Based on Deep Reinforcement Learning,2021,10.1088/1742-6596/1883/1/012111,L,False,,https://doi.org/10.1088/1742-6596/1883/1/012111
+A0480,SWIRL: A SequentialWindowed Inverse Reinforcement Learning Algorithm for Robot Tasks With Delayed Rewards,2020,10.1007/978-3-030-43089-4_43,L,False,,https://doi.org/10.1007/978-3-030-43089-4_43
+A0481,Modelling autonomous parallel parking procedure for car-like robot avrora unior in gazebo simulator,2020,10.5954/ICAROB.2020.OS18-1,G,False,,https://doi.org/10.5954/ICAROB.2020.OS18-1
+A0482,An Online Path Planning with Modified Autonomous Parallel Parking Controller for Collision Avoidance,2021,10.1007/978-981-16-1502-3_41,K,False,,https://doi.org/10.1007/978-981-16-1502-3_41
+A0483,An adaptive motion planning algorithm for obstacle avoidance in autonomous vehicle parking,2021,10.11591/IJAI.V10.I3.PP687-697,K,False,,https://doi.org/10.11591/IJAI.V10.I3.PP687-697
+A0484,Research on automatic parking system strategy,2021,10.3390/wevj12040200,S,False,,https://doi.org/10.3390/wevj12040200
+A0485,Clothoid curve optimization for parallel parking path planning and tracking control,2021,10.1088/1742-6596/2093/1/012004,G,False,,https://doi.org/10.1088/1742-6596/2093/1/012004
+A0486,Around-view-monitoring-based automatic parking system using parking line detection,2021,10.3390/app112411905,G,False,,https://doi.org/10.3390/app112411905
+A0487,On Minimum Parking Space Required by Automatic Parallel Parking,2022,10.3390/s22030795,G,False,,https://doi.org/10.3390/s22030795
+A0488,Custom distribution for sampling-based motion planning,2022,10.1007/s40430-022-03379-0,L,False,,https://doi.org/10.1007/s40430-022-03379-0
+A0489,Hierarchies of Planning and Reinforcement Learning for Robot Navigation,2021,10.1109/ICRA48506.2021.9561151,L,True,VIII.B,https://doi.org/10.1109/ICRA48506.2021.9561151
+A0490,Research on Path Planning and Tracking of Automatic Parking,2022,10.1007/978-981-19-0390-8_21,G,False,,https://doi.org/10.1007/978-981-19-0390-8_21
+A0491,Enhanced decision making in multi-scenarios for autonomous vehicles using alternative bidirectional Q network,2022,10.1007/s00521-022-07278-2,L,False,,https://doi.org/10.1007/s00521-022-07278-2
+A0492,An Autonomous Parallel Parking Algorithm for Car-like Mobile Robots,2022,10.1007/s40313-022-00924-z,G,False,,https://doi.org/10.1007/s40313-022-00924-z
+A0493,Modeling analysis of automatic parking path planning for wheeled AGV,2022,10.1088/1742-6596/2303/1/012058,O,False,,https://doi.org/10.1088/1742-6596/2303/1/012058
+A0495,Hybrid Navigation System Based Autonomous Positioning and Path Planning for Mobile Robots,2022,10.1186/s10033-022-00775-4,G,False,,https://doi.org/10.1186/s10033-022-00775-4
+A0497,Automatic Parking Path Optimization Based on Immune Moth Flame Algorithm for Intelligent Vehicles,2022,10.3390/sym14091923,O,False,,https://doi.org/10.3390/sym14091923
+A0498,"A Comparative Analysis Between Proposed Neuro-fuzzy, Fuzzy, and Heuristic-Neuro-fuzzy Controller for Autonomous Vehicle Parking in the Dynamic Environment",2022,10.1007/s42979-022-01382-9,L,False,,https://doi.org/10.1007/s42979-022-01382-9
+A0499,Spatio-temporal heuristic method: a trajectory planning for automatic parking considering obstacle behavior,2022,10.1108/JICV-01-2022-0002,S,True,IV.C,https://doi.org/10.1108/JICV-01-2022-0002
+A0500,Parallel Parking: Optimal Entry and Minimum Slot Dimensions,2022,10.5220/0011045600003191,S,False,,https://doi.org/10.5220/0011045600003191
+A0501,Continuous-Curvature Path Planner Based on RS Algorithm,2023,10.1007/978-981-19-3842-9_57,G,False,,https://doi.org/10.1007/978-981-19-3842-9_57
+A0502,Geometric Path Plans for Perpendicular/Parallel Reverse Parking in a Narrow Parking Spot with Surrounding Space,2022,10.3390/vehicles4040063,G,False,,https://doi.org/10.3390/vehicles4040063
+A0503,A fast analytical local path planning method with applications in parking scenarios,2024,10.1177/09544070231154457,G,False,,https://doi.org/10.1177/09544070231154457
+A0504,Parallel Parking Path Planning Based on Improved Arctangent Function Optimization,2023,10.1007/s12239-023-0003-z,O,False,,https://doi.org/10.1007/s12239-023-0003-z
+A0505,Search-Based Path Planning Algorithm for Autonomous Parking: Multi-Heuristic Hybrid A,2022,10.1109/CCDC55256.2022.10033530,S,False,,https://doi.org/10.1109/CCDC55256.2022.10033530
+A0506,Optimization-Based Motion Planning for Autonomous Parking Considering Dynamic Obstacle: A Hierarchical Framework,2022,10.1109/CCDC55256.2022.10033904,S,False,,https://doi.org/10.1109/CCDC55256.2022.10033904
+A0507,Hierarchical Parking Path Planning Based on Optimal Parking Positions,2023,10.1007/s42154-022-00214-z,S,False,,https://doi.org/10.1007/s42154-022-00214-z
+A0508,Neural Motion Planning for Autonomous Parking,2023,10.1007/s12555-022-0082-z,L,True,VIII.C,https://doi.org/10.1007/s12555-022-0082-z
+A0509,An Optimization-Based High-Precision Flexible Online Trajectory Planner for Forklifts,2023,10.3390/act12040162,O,False,,https://doi.org/10.3390/act12040162
+A0510,DeepParking: Deep Learning-Based Planning Method for Autonomous Parking,2023,10.1007/978-3-031-32910-4_2,L,False,,https://doi.org/10.1007/978-3-031-32910-4_2
+A0511,Deep Reinforcement Learning for Automated Car Parking,2023,10.1007/978-3-031-30333-3_16,L,False,,https://doi.org/10.1007/978-3-031-30333-3_16
+A0513,Model-Based Predictive Control and Reinforcement Learning for Planning Vehicle-Parking Trajectories for Vertical Parking Spaces,2023,10.3390/s23167124,L,False,,https://doi.org/10.3390/s23167124
+A0514,An Autonomous Parking System using the Hybridization of the Rapidly-Exploring Random Trees Star and Ant Colony System,2023,10.37934/ARASET.31.1.291297,S,False,,https://doi.org/10.37934/ARASET.31.1.291297
+A0515,Improved Path Planning Algorithms for Non-Holonomic Autonomous Vehicles in Industrial Environments with Narrow Corridors: Roadmap Hybrid A∗ and Waypoints Hybrid A∗,2023,10.1109/ECMR59166.2023.10256368,S,False,,https://doi.org/10.1109/ECMR59166.2023.10256368
+A0516,iCOIL: Scenario Aware Autonomous Parking Via Integrated Constrained Optimization and Imitation Learning,2023,10.1109/ICDCSW60045.2023.00021,L,False,,https://doi.org/10.1109/ICDCSW60045.2023.00021
+A0517,Optimization Design of Parking Models Based on Complex and Random Parking Environments,2023,10.3390/wevj14120344,G,False,,https://doi.org/10.3390/wevj14120344
+A0518,Automated Parking in CARLA: A Deep Reinforcement Learning-Based Approach,2024,10.1007/978-3-031-48121-5_50,L,False,,https://doi.org/10.1007/978-3-031-48121-5_50
+A0519,Reachable Set-Based Path Planning for Automated Vertical Parking System,2023,10.1109/ITSC57777.2023.10421866,S,False,,https://doi.org/10.1109/ITSC57777.2023.10421866
+A0520,Model predictive control combined reinforcement learning for automatic vehicles applied in intelligent transportation system,2024,10.12928/TELKOMNIKA.v22i2.25274,L,False,,https://doi.org/10.12928/TELKOMNIKA.v22i2.25274
+A0521,Parallel Parking Path Planning and Tracking Control Based on Simulated Annealing Algorithm,2024,10.1007/s12239-024-00087-7,O,False,,https://doi.org/10.1007/s12239-024-00087-7
+A0522,Improved Immune Moth–Flame Optimization Based on Gene Correction for Automatic Reverse Parking,2024,10.3390/s24072270,O,False,,https://doi.org/10.3390/s24072270
+A0523,Accurate data-driven sliding mode parking control for autonomous ground vehicles with efficient trajectory planning in dynamic industrial scenarios,2024,10.1007/s11071-024-09657-x,S,False,,https://doi.org/10.1007/s11071-024-09657-x
+A0524,Automatic Vertical Parking Reference Trajectory Based on Improved Immune Shark Smell Optimization,2024,10.3390/a17070308,O,False,,https://doi.org/10.3390/a17070308
+A0525,Variable-Step-Length Hybrid A* Based on Dichotomy Optimization for Path Planning of Autonomous Mining Trucks*,2024,10.1007/978-3-031-70392-8_91,S,False,,https://doi.org/10.1007/978-3-031-70392-8_91
+A0526,Set-based trajectory planning for a car-like vehicle,2024,10.1109/CoDIT62066.2024.10708093,S,False,,https://doi.org/10.1109/CoDIT62066.2024.10708093
+A0527,Research on Optimal Path Planning for Automatic Parking Systems,2024,10.1088/1742-6596/2890/1/012025,G,False,,https://doi.org/10.1088/1742-6596/2890/1/012025
+A0528,Parking Trajectory Planning for Autonomous Vehicles Under Narrow Terminal Constraints,2024,10.3390/electronics13245041,S,False,,https://doi.org/10.3390/electronics13245041
+A0529,"ParkingE2E: Camera-based End-to-end Parking Network, from Images to Planning",2024,10.1109/IROS58592.2024.10801763,L,True,VIII.D,https://doi.org/10.1109/IROS58592.2024.10801763
+A0530,Automatic car parking: A reinforcement learning approach,2003,10.1007/3-540-44868-3_28,L,False,,https://doi.org/10.1007/3-540-44868-3_28
+A0531,A feasible parking algorithm in form of path planning and following,2019,10.1145/3366194.3366196,G,False,,https://doi.org/10.1145/3366194.3366196
+A0532,Research on Obstacle Avoidance and Trajectory Planning Strategy of Automatic Parking System,2020,10.1145/3407703.3407715,G,False,,https://doi.org/10.1145/3407703.3407715
+A0533,Improved Particle Swarm Optimization Algorithm for Automatic Entering Parking Space Based on Spline Theory,2021,10.1145/3448734.3450866,O,False,,https://doi.org/10.1145/3448734.3450866
+A0534,Automatic Parking Trajectory Planning Based on Multi-objective Optimal Trajectory Decision Algorithm,2021,10.1145/3448734.3450909,S,False,,https://doi.org/10.1145/3448734.3450909
+A0535,Research on Vertical Parking Path Planning for Smart Cars,2024,10.1145/3687488.3687494,O,False,,https://doi.org/10.1145/3687488.3687494
+A0536,Research on Parking Method of Narrow Parking Space Based on Coordinated Control,2026,10.1145/3821835.3821916,G,False,,https://doi.org/10.1145/3821835.3821916
+A0537,A new algorithm for reverse car parking problem,2005,,O,False,,https://www.scopus.com/pages/publications/21944441956?origin=resultslist
+A0538,Fuzzy logic control for automobiles II: Navigation and collision avoidance system,2006,10.1007/978-1-84628-469-4_11,K,False,,https://doi.org/10.1007/978-1-84628-469-4_11
+A0539,Nonholonomic motion planning of mobile robots,2009,10.1007/978-1-84882-985-5_25,G,False,,https://doi.org/10.1007/978-1-84882-985-5_25
+A0540,Classic and Modern Methods of Automatic Parking Control of Self-driving Cars,2024,10.1007/978-3-031-51057-1_15,L,False,,https://doi.org/10.1007/978-3-031-51057-1_15
+A0541,Navigating Uncertainties with Active Inference and Probabilistic Diffusion,2026,10.1007/978-3-032-16955-6_24,L,False,,https://doi.org/10.1007/978-3-032-16955-6_24
+A0542,A CARLA Parking Environment for Training Deep-Reinforcement Learning Agents,2026,10.1007/978-3-032-17174-0_11,L,False,,https://doi.org/10.1007/978-3-032-17174-0_11
+A0543,Waypoint selection in constrained domains (for cooperative systems),2007,10.1007/978-3-540-74356-9_12,K,False,,https://doi.org/10.1007/978-3-540-74356-9_12
+A0546,Parking Path Planning Method Based on Improved Hybrid A* Algorithm,2026,10.1007/978-981-95-4049-5_9,S,False,,https://doi.org/10.1007/978-981-95-4049-5_9
+A0547,Automatic Parallel Parking Car,2025,10.1007/978-981-96-0047-2_1,K,False,,https://doi.org/10.1007/978-981-96-0047-2_1
+A0548,Application of TD3 Algorithm with Adaptive Parameter Noise Mechanism in Automatic Parking,2025,10.1007/978-981-96-3013-4_14,L,False,,https://doi.org/10.1007/978-981-96-3013-4_14
+A0549,An Accelerated Two-Stage Motion Planner for Autonomous Parking Using ADMM,2025,10.1007/978-981-96-3961-8_8,O,False,,https://doi.org/10.1007/978-981-96-3961-8_8
+A0550,SA-RS: Efficient Path Planning for Autonomous Parking Systems Via Skeleton-Assisted Reeds-Shepp Curves,2025,10.1007/978-981-96-6827-4_38,S,False,,https://doi.org/10.1007/978-981-96-6827-4_38
+A0552,Multi-scenario Automatic Parking Based on Deep Reinforcement Learning,2025,10.1007/978-981-97-9644-1_52,L,False,,https://doi.org/10.1007/978-981-97-9644-1_52
+A0553,End-to-End Automatic Parking Based on Proximal Policy Optimization Algorithm in Carla,2024,10.1007/978-981-99-8018-5_27,L,False,,https://doi.org/10.1007/978-981-99-8018-5_27
+A0554,Path Planning of Automatic Parking System by a Point-Based Genetic Algorithm,2024,10.1007/978-981-99-8540-1_36,O,False,,https://doi.org/10.1007/978-981-99-8540-1_36
+A0555,Reinforcement Learning-Based Algorithm for Real-Time Automated Parking Decision Making,2024,10.1007/978-981-99-9119-8_22,L,False,,https://doi.org/10.1007/978-981-99-9119-8_22
+A0556,Optimization on roadside parallel berth planning based on hybrid model,2019,10.1061/9780784482292.397,O,False,,https://doi.org/10.1061/9780784482292.397
+A0557,Vertical Parking Control and Optimization Method Based on MPC,2024,10.1061/9780784485484.054,O,False,,https://doi.org/10.1061/9780784485484.054
+A0558,A Path Planning and Model Predictive Control for Automatic Parking System,2020,10.4271/2020-01-0121,G,False,,https://doi.org/10.4271/2020-01-0121
+A0559,A Path Planning Method Based on Hybrid A-Star and RS Algorithm,2020,10.4271/2020-01-5177,S,False,,https://doi.org/10.4271/2020-01-5177
+A0560,A priori map-based automated valet parking with accurate adjustment ability for automatic charging,2021,10.1504/IJVD.2021.122691,F,False,,https://doi.org/10.1504/IJVD.2021.122691
+A0561,A topological map-based path coordination strategy for autonomous parking,2019,10.4271/2019-01-0691,G,False,,https://doi.org/10.4271/2019-01-0691
+A0562,A Trajectory Planning and Fuzzy Control for Autonomous Intelligent Parking System,2017,10.4271/2017-01-0032,G,False,,https://doi.org/10.4271/2017-01-0032
+A0563,A Fast and Accurate Collision Detection Method During Automated Valet Parking for Autonomous Vehicle in Narrow Space,2023,10.1109/ITSC57777.2023.10422303,S,True,IV.A,https://doi.org/10.1109/ITSC57777.2023.10422303
+A0564,A Fusion Method of Reinforcement Learning and Model Predictive Control for Automated Parking Scenarios,2026,10.1109/ISAC69835.2026.11567514,L,False,,https://doi.org/10.1109/ISAC69835.2026.11567514
+A0565,A Hierarchical Autonomous Parking Method Based on Complexity-Adaptive Hybrid-Action Constrained Reinforcement Learning,2025,10.1109/ICARCE67182.2025.11361711,L,False,,https://doi.org/10.1109/ICARCE67182.2025.11361711
+A0566,A Hierarchical Optimization Framework for Parking Maneuver of Automated Vehicle,2022,10.1109/ICACR55854.2022.9935542,O,False,,https://doi.org/10.1109/ICACR55854.2022.9935542
+A0567,A hybrid-control approach to the parking problem of a wheeled vehicle using limited view-angle visual feedback,2004,10.1177/0278364904042196,F,True,VII.B,https://doi.org/10.1177/0278364904042196
+A0568,A hybrid strategy for parallel parking by combining geometric and optimization planners,2024,10.1109/AIIM64537.2024.10934415,O,False,,https://doi.org/10.1109/AIIM64537.2024.10934415
+A0569,A Jacobi-like acceleration for dynamic programming,2016,10.1109/CDC.2016.7799408,O,False,,https://doi.org/10.1109/CDC.2016.7799408
+A0570,A Low-Dimensional Optimization Method for Parallel Parking Path Planning,2025,10.1109/ICEAAI64185.2025.10956230,O,False,,https://doi.org/10.1109/ICEAAI64185.2025.10956230
+A0571,A Maximum Entropy Inverse Reinforcement Learning Algorithm for Automatic Parking,2021,10.1109/CVCI54083.2021.9661263,L,False,,https://doi.org/10.1109/CVCI54083.2021.9661263
+A0573,A novel control strategy of automatic parallel parking system based on Q-learning,2024,10.1177/09544070221137406,L,False,,https://doi.org/10.1177/09544070221137406
+A0574,A novel design for full automatic parking system,2012,10.1109/ITST.2012.6425159,G,False,,https://doi.org/10.1109/ITST.2012.6425159
+A0575,A Novel Intelligent Parallel Parking System Based on Fuzzy Logic without Using Sensor,2020,10.1109/ICSPIS51611.2020.9349549,K,False,,https://doi.org/10.1109/ICSPIS51611.2020.9349549
+A0576,A Novel Scenario-based Path Planning Method for Narrow Parking Space,2023,10.1109/CCDC58219.2023.10327190,S,False,,https://doi.org/10.1109/CCDC58219.2023.10327190
+A0577,A parallel parking system for a car-like robot with sensor guidance,1999,10.1243/0954406991522527,G,False,,https://doi.org/10.1243/0954406991522527
+A0578,A parking algorithm for an autonomous vehicle,2008,10.1109/IVS.2008.4621317,G,True,III,https://doi.org/10.1109/IVS.2008.4621317
+A0579,A parking algorithm for Parking Assist System,2011,10.1109/ICEICE.2011.5777724,G,False,,https://doi.org/10.1109/ICEICE.2011.5777724
+A0580,A Parking Trajectory Planning Method based on Geometric Constraints,2020,10.1109/CAC51589.2020.9327525,O,False,,https://doi.org/10.1109/CAC51589.2020.9327525
+A0581,A path-planning algorithm for automatic parallel parking,2013,10.1109/IMCCC.2013.108,G,False,,https://doi.org/10.1109/IMCCC.2013.108
+A0582,A path planning method for assistant parallel car-parking,2012,10.1109/ISCID.2012.168,O,False,,https://doi.org/10.1109/ISCID.2012.168
+A0583,A robust design of Hybrid Fuzzy Controller with Fuzzy Decision Tree for autonomous intelligent parking system,2014,10.1109/ACC.2014.6859439,K,False,,https://doi.org/10.1109/ACC.2014.6859439
+A0584,A Self-Interactive Action-Search Method for Autonomous Vehicle Parking with Gated Recurrent Temporal Modeling,2025,10.1109/DDCLS66240.2025.11064962,L,False,,https://doi.org/10.1109/DDCLS66240.2025.11064962
+A0585,Simple path planning system using fuzzy rules and a potential field,1994,,F,True,VII.A,https://www.scopus.com/pages/publications/0028729178?origin=resultslist
+A0586,A straightforward approach of Automatic Parking System -Training-Recording- Play back,2012,10.1109/ISCAS.2012.6272134,K,False,,https://doi.org/10.1109/ISCAS.2012.6272134
+A0587,A study of autonomous parking for a 4-wheel driven mobile robot,2007,10.1109/CHICC.2006.4347281,F,False,,https://doi.org/10.1109/CHICC.2006.4347281
+A0588,A study on automatic parking for automobiles using rational policy making method,2008,10.1109/SMCIA.2008.5045927,L,False,,https://doi.org/10.1109/SMCIA.2008.5045927
+A0589,A visual parking guidance for surround view monitoring system,2015,10.1109/IVS.2015.7225662,G,False,,https://doi.org/10.1109/IVS.2015.7225662
+A0590,Actual-Vehicle Verification of Automatic Parking in Narrow Spaces Considering Precise Collision Avoidance Constraints for Rectangular Objects,2023,10.23919/SICE59929.2023.10354159,O,False,,https://doi.org/10.23919/SICE59929.2023.10354159
+A0591,Adaptive Firefly Algorithm for nonholonomic motion planning of car-like system,2013,10.1109/CEC.2013.6557825,O,False,,https://doi.org/10.1109/CEC.2013.6557825
+A0592,Adaptive Fuzzy Systems for Backing up a Truck-and-Trailer,1992,10.1109/72.125862,L,False,,https://doi.org/10.1109/72.125862
+A0593,Adaptive path planning for autonomous parking based on hybrid PSO-GA optimization algorithm,2026,10.1177/09544070251325982,O,False,,https://doi.org/10.1177/09544070251325982
+A0594,AGV Trajectory Planning Based on Multi-Objective Quantum Particle Swarm Optimization Algorithm in the Sight of Essential Supply Distribution during an Epidemic,2023,10.1109/CCDC58219.2023.10327463,O,False,,https://doi.org/10.1109/CCDC58219.2023.10327463
+A0595,Intelligent parking method for trucks in presence of fixed and moving obstacles randomly,2012,10.4028/www.scientific.net/AMM.110-116.4373,K,False,,https://doi.org/10.4028/www.scientific.net/AMM.110-116.4373
+A0596,Examining the use of B-splines in parking assist systems,2014,10.4028/www.scientific.net/AMM.490-491.1025,G,False,,https://doi.org/10.4028/www.scientific.net/AMM.490-491.1025
+A0597,Implementation of a semi-active parking assistance system,2012,10.4028/www.scientific.net/AMR.433-440.6717,K,False,,https://doi.org/10.4028/www.scientific.net/AMR.433-440.6717
+A0598,Research on path planning of automatic parking system,2012,10.4028/www.scientific.net/AMR.590.416,G,False,,https://doi.org/10.4028/www.scientific.net/AMR.590.416
+A0599,An Efficient Path Planning Methodology Based on the Starting Region Selection,2020,10.4271/2020-01-0118,G,False,,https://doi.org/10.4271/2020-01-0118
+A0600,An end-to-end fully automatic bay parking approach for autonomous vehicles,2018,10.1115/DSCC2018-9126,L,True,VIII.D,https://doi.org/10.1115/DSCC2018-9126
+A0602,An Autonomous Valet Parking Algorithm for Path Planning and Tracking,2022,10.1109/VTC2022-Fall57202.2022.10012883,S,False,,https://doi.org/10.1109/VTC2022-Fall57202.2022.10012883
+A0603,An emulation of autonomous parallel parking system using fuzzy logic control,2009,,K,False,,https://www.scopus.com/pages/publications/77951097882?origin=resultslist
+A0605,An exponentially ε-convergent control algorithm for chained systems and its application to automatic parking systems,2006,10.1109/TCST.2006.880206,F,True,VII.B,https://doi.org/10.1109/TCST.2006.880206
+A0606,An RRT∗ Optimization-based Path Planning Method for Ground Module of Air-ground Vehicle,2023,10.1109/CCDC58219.2023.10326482,O,False,,https://doi.org/10.1109/CCDC58219.2023.10326482
+A0607,ARRT∗: A Hybrid Heuristic RRT∗ Approach for Efficient Path Planning,2025,10.1109/ITSC60802.2025.11423446,S,False,,https://doi.org/10.1109/ITSC60802.2025.11423446
+A0608,Assistive Parking Systems Knowledge Transfer to End-To-End Deep Learning for Autonomous Parking,2020,10.1109/ICMRE49073.2020.9065014,L,False,,https://doi.org/10.1109/ICMRE49073.2020.9065014
+A0609,Multi-Objective Path Planning for Parallel Parking Based on NSGA-II Algorithm,2024,10.3233/ATDE231102,O,False,,https://doi.org/10.3233/ATDE231102
+A0610,Auto parking path planning system using modified Reeds-Shepp curve algorithm,2014,10.1109/URAI.2014.7057441,G,False,,https://doi.org/10.1109/URAI.2014.7057441
+A0611,Automated Perpendicular Parking System with Approximated Clothoid-Based Local Path Planning,2021,10.1109/LCSYS.2020.3044254,F,False,,https://doi.org/10.1109/LCSYS.2020.3044254
+A0612,Automated Valet Parking using Double Deep Q Learning,2023,10.1109/ICAECIS58353.2023.10170029,L,False,,https://doi.org/10.1109/ICAECIS58353.2023.10170029
+A0613,Automatic parking via bidirectional planning with model predictive control,2026,10.1080/18824889.2026.2649420,O,False,,https://doi.org/10.1080/18824889.2026.2649420
+A0614,Automatic parking with collision avoidance,2004,10.1142/9789812702661_0085,O,False,,https://doi.org/10.1142/9789812702661_0085
+A0615,Automatic Parking Control Algorithm for Four-Wheeled Vehicles With Ackerman Steering Mechanisms,2025,10.1109/ACCESS.2025.3631858,G,False,,https://doi.org/10.1109/ACCESS.2025.3631858
+A0617,Automatic Parking for a Surgical Robotic Patient-Side Cart Using Monocular Vision,2023,10.1109/ROBIO58561.2023.10354954,G,False,,https://doi.org/10.1109/ROBIO58561.2023.10354954
+A0618,Automatic Parking Model Based on Segmented Multi-Objective Optimal Trajectory Planning,2022,10.1109/CAC57257.2022.10055306,S,False,,https://doi.org/10.1109/CAC57257.2022.10055306
+A0619,Automatic parking path planning and tracking control under two-vehicle coordination,2026,10.1177/09544070251370808,S,False,,https://doi.org/10.1177/09544070251370808
+A0620,Automatic parking paths planning research based on scattering points six-degree polynomial and easement curve,2023,10.1177/09544070221076594,G,False,,https://doi.org/10.1177/09544070221076594
+A0621,Automatic parking problem based on path planning,2023,10.1109/ICCECT57938.2023.10141401,S,False,,https://doi.org/10.1109/ICCECT57938.2023.10141401
+A0622,Automatic Parking Trajectory Optimization: A Hybrid Genetic Algorithm with Q Learning,2025,10.1109/RusAutoCon65989.2025.11177440,O,False,,https://doi.org/10.1109/RusAutoCon65989.2025.11177440
+A0623,Automatic Parking Trajectory Planning Based on Recurrent Neural Network,2018,10.1109/ICSESS.2018.8663845,L,False,,https://doi.org/10.1109/ICSESS.2018.8663845
+A0624,Automatic perpendicular parking trajectory planning and following for vehicle,2019,10.1109/EITCE47263.2019.9095133,G,False,,https://doi.org/10.1109/EITCE47263.2019.9095133
+A0625,Automatic Reverse Parking Algorithm for Inter-Vehicle Spaces Using Rear 2D Lidar,2023,10.1109/ICCE-Asia59966.2023.10326354,F,False,,https://doi.org/10.1109/ICCE-Asia59966.2023.10326354
+A0626,Automatic vehicle parallel parking design using fifth degree polynomial path planning,2011,10.1109/VETECF.2011.6093275,G,False,,https://doi.org/10.1109/VETECF.2011.6093275
+A0627,Automatic Vertical Parking Path Planning Based on Clothoid Curve,2022,,G,False,,https://www.scopus.com/pages/publications/85166385324?origin=resultslist
+A0628,Automatic Vertical Parking Path Planning Based on Clothoid Curve and Stanley Algorithm,2022,10.1109/ICISCAE55891.2022.9927631,G,False,,https://doi.org/10.1109/ICISCAE55891.2022.9927631
+A0629,Autonomous Parking via Kinematics-Aware Hybrid A* Path Planning and Learning-Driven Trajectory Control,2026,10.1142/S0218001426520117,S,False,,https://doi.org/10.1142/S0218001426520117
+A0630,Autonomous Car Parking System using Deep Reinforcement Learning,2021,10.1109/ICITech50181.2021.9590169,L,False,,https://doi.org/10.1109/ICITech50181.2021.9590169
+A0631,Autonomous Car Parking System using Fuzzy Logic,2021,10.1109/ICCE50685.2021.9427701,K,False,,https://doi.org/10.1109/ICCE50685.2021.9427701
+A0632,Autonomous docking trajectory planning of heavy AGV based on slip compensation model,2023,10.1109/ACCTCS58815.2023.00061,S,False,,https://doi.org/10.1109/ACCTCS58815.2023.00061
+A0633,Autonomous parallel parking of a vehicle in a limited space using a RBF network and a feedback linearization controller,2012,10.1109/ICCKE.2012.6395363,L,False,,https://doi.org/10.1109/ICCKE.2012.6395363
+A0634,Autonomous parking: A unified motion planning framework based on simultaneous dynamic optimization,2015,10.1109/ChiCC.2015.7260565,O,False,,https://doi.org/10.1109/ChiCC.2015.7260565
+A0635,Autonomous Parking System for Vehicles: Trajectory Planning and Control,2023,10.1109/ICSC58660.2023.10449732,G,False,,https://doi.org/10.1109/ICSC58660.2023.10449732
+A0636,Autonomous Robotaxi Docking Using Digital Twin Vision and LiDAR Planning,2026,10.1109/GTSS68743.2026.11679770,S,False,,https://doi.org/10.1109/GTSS68743.2026.11679770
+A0637,Autonomous Target Docking of Nonholonomic Mobile Robots Using Relative Pose Measurements,2021,10.1109/TIE.2020.3001805,G,False,,https://doi.org/10.1109/TIE.2020.3001805
+A0638,Autonomous Valet Parking with Asynchronous Advantage Actor-Critic Proximal Policy Optimization,2022,10.1109/CCWC54503.2022.9720881,L,False,,https://doi.org/10.1109/CCWC54503.2022.9720881
+A0639,Autonomous vehicle parking using finite state automata learned by J-CC artificial neural nets,2002,10.1109/SBRN.2002.1181472,L,False,,https://doi.org/10.1109/SBRN.2002.1181472
+A0640,Competitive goal coordination in automatic parking,2004,,O,False,,https://www.scopus.com/pages/publications/35048815238?origin=resultslist
+A0641,Back-driving a truck with suboptimal distance trajectories: A fuzzy logic control approach,1997,10.1109/91.618274,G,False,,https://doi.org/10.1109/91.618274
+A0642,AUTOMATIC ROBOT CAR PARALLEL PARKING SYSTEM USING ARTIFICIAL NEURAL NETWORK,2024,10.2495/BE470051,L,False,,https://doi.org/10.2495/BE470051
+A0643,Biased Target-tree Algorithm with RRT for Reducing Parking Path Planning Time,2023,10.1109/IV55152.2023.10186712,L,False,,https://doi.org/10.1109/IV55152.2023.10186712
+A0644,Bidirectional best first based autonomous parallel parking system,2011,10.1109/ECTICON.2011.5947908,S,False,,https://doi.org/10.1109/ECTICON.2011.5947908
+A0645,Camera-Based End-to-End Parking with Adaptive Target Encoding and Bidirectional Cross-Attention,2025,10.1109/AIAHPC66801.2025.11290208,L,False,,https://doi.org/10.1109/AIAHPC66801.2025.11290208
+A0646,Car-like mobile robot reverse parking: Using fuzzy logic control approach,2011,10.1109/RVSP.2011.20,K,False,,https://doi.org/10.1109/RVSP.2011.20
+A0647,Cell mapping based fuzzy control of car parking,1998,10.1109/ROBOT.1998.680716,L,False,,https://doi.org/10.1109/ROBOT.1998.680716
+A0649,Application of Sigmoidal Gompertz Curves in Reverse Parallel Parking for Autonomous Vehicles,2015,10.5772/61238,O,False,,https://doi.org/10.5772/61238
+A0650,Circular Arc Based Path Smoothing for Precise Forklift Navigation and Orientation Alignment,2025,10.1109/ICoCSETI63724.2025.11019470,G,False,,https://doi.org/10.1109/ICoCSETI63724.2025.11019470
+A0652,Combination of fuzzy logic control and back propagation neural networks for the autonomous driving control of car-like mobile robot systems,2010,,G,False,,https://www.scopus.com/pages/publications/78649307335?origin=resultslist
+A0653,Comparison of fuzzy and neural truck backer-upper control systems,1990,,K,False,,https://www.scopus.com/pages/publications/0025559236?origin=resultslist
+A0654,Computational intelligence in control - A comparison of several neuro-fuzzy systems,2000,,L,False,,https://www.scopus.com/pages/publications/0034429891?origin=resultslist
+A0655,Deep reinforcement learning-based autonomous parking design with neural network compute accelerators,2022,10.1002/cpe.6670,L,False,,https://doi.org/10.1002/cpe.6670
+A0657,Continuous Curvature Parking Path Planning for Unmanned Mining Trucks Using Transition Curves and Model Predictive Control,2024,10.4271/02-18-01-0003,G,False,,https://doi.org/10.4271/02-18-01-0003
+A0658,Control of car-like mobile robots for posture stabilization,1999,,F,False,,https://www.scopus.com/pages/publications/0033311504?origin=resultslist
+A0659,Controlled Parking,2009,10.1109/MCS.2009.932394,G,False,,https://doi.org/10.1109/MCS.2009.932394
+A0660,Curvature Continuous Path Planning with Reverse Searching for Efficient and Precise Autonomous Parking,2022,10.1109/ITSC55140.2022.9922212,S,True,IV.C,https://doi.org/10.1109/ITSC55140.2022.9922212
+A0661,Cusp poses prediction algorithm for parking paths inspired by the curl field,2026,10.1177/09544070261501865,S,True,IV.B,https://doi.org/10.1177/09544070261501865
+A0662,Customized Flat Paper Pallet Picking Path Planning of Intelligent Forklift Based on GPOPS,2025,10.1109/ICAACE65325.2025.11019968,O,False,,https://doi.org/10.1109/ICAACE65325.2025.11019968
+A0663,Design and implementation of path planning algorithm for vehicle parking,2016,10.15918/j.jbit1004-0579.201625.0408,G,False,,https://doi.org/10.15918/j.jbit1004-0579.201625.0408
+A0664,Design and Implementation of Parking Control Algorithm for Autonomous Valet Parking,2016,10.4271/2016-01-0146,G,False,,https://doi.org/10.4271/2016-01-0146
+A0665,Design of Automatic Parallel Parking System Based on Multi-Point Preview Theory,2018,10.4271/2018-01-0604,G,False,,https://doi.org/10.4271/2018-01-0604
+A0666,Design of automatic parking system using genetic algorithm,2013,,O,False,,https://www.scopus.com/pages/publications/84896457252?origin=resultslist
+A0667,Design and implementation of autonomous parallel and vertical parking mobile vehicle,2018,10.1109/CEIT.2018.8751778,G,False,,https://doi.org/10.1109/CEIT.2018.8751778
+A0668,Design and implementation of fuzzy garage-parking control for a PC-based model car,1997,,K,False,,https://www.scopus.com/pages/publications/0031349788?origin=resultslist
+A0669,Design and implementation of path generation algorithm for controlling autonomous driving and parking,2012,,G,False,,https://www.scopus.com/pages/publications/84872530016?origin=resultslist
+A0670,Design of an image-based fuzzy controller for autonomous parking of four-wheeled mobile robots,2016,10.3233/JAE-162180,K,False,,https://doi.org/10.3233/JAE-162180
+A0672,Design of Collision Free Automated Angular Parking,2021,10.1109/SPIN52536.2021.9565950,G,False,,https://doi.org/10.1109/SPIN52536.2021.9565950
+A0673,Design of Explainable Deep Reinforcement Learning for Autonomous Vertical Parking,2026,10.1109/ACDSA67686.2026.11467987,L,False,,https://doi.org/10.1109/ACDSA67686.2026.11467987
+A0674,Design of Genetic Fuzzy Parallel Parking Control Systems,2003,,K,False,,https://www.scopus.com/pages/publications/0142231073?origin=resultslist
+A0675,Designing a hierarchical fuzzy controller for backing-up a four wheel autonomous robot,2008,10.1109/ACC.2008.4587269,K,False,,https://doi.org/10.1109/ACC.2008.4587269
+A0677,Development of a practical automatic parking technology for automobiles,2006,10.1109/cdc.2006.376904,F,False,,https://doi.org/10.1109/cdc.2006.376904
+A0679,Development of an auto-parking system with physical limitations,2004,,F,False,,https://www.scopus.com/pages/publications/12744260106?origin=resultslist
+A0680,Development of an automatic parallel parking system for nonholonomic mobile robot,2011,10.1109/INECCE.2011.5953847,G,False,,https://doi.org/10.1109/INECCE.2011.5953847
+A0681,Development of autonomous balanced parking control system which used algorithm,2007,10.1109/ICCAS.2007.4406965,F,False,,https://doi.org/10.1109/ICCAS.2007.4406965
+A0682,Development of Deep-Learning-Based Autonomous Agents for Low-Speed Maneuvering in Unity,2024,10.26599/JICV.2023.9210039,L,False,,https://doi.org/10.26599/JICV.2023.9210039
+A0683,Development of intelligent parking support system for welfare vehicle,2003,10.1109/CIRA.2003.1222263,K,False,,https://doi.org/10.1109/CIRA.2003.1222263
+A0684,Development of Planning and Tracking Logic for Perpendicular Parking Trajectories in Narrow Spaces Considering Rear-Wheel Steering,2026,10.1109/ACCESS.2025.3646346,G,True,III,https://doi.org/10.1109/ACCESS.2025.3646346
+A0685,Development of Rule-Based Agents for Autonomous Parking Systems by Association Rules Mining,2019,10.1109/ICMLC48188.2019.8949201,L,False,,https://doi.org/10.1109/ICMLC48188.2019.8949201
+A0686,Differential Dynamic Programming for the Optimal Control Problem with an Ellipsoidal Target Set and Its Statistical Inference,2025,10.23919/ICCAS66577.2025.11301263,O,False,,https://doi.org/10.23919/ICCAS66577.2025.11301263
+A0687,DSMPC-DCBF: A Hierarchical Parking Trajectory Optimization Method Based on MPC,2024,10.1109/ACIRS62330.2024.10684943,O,False,,https://doi.org/10.1109/ACIRS62330.2024.10684943
+A0688,Dynamic Adjustment of Reward Function for Proximal Policy Optimization with Imitation Learning: Application to Automated Parking Systems,2022,10.1109/IV51971.2022.9827194,L,False,,https://doi.org/10.1109/IV51971.2022.9827194
+A0689,End-to-End Style Parking Algorithm Development Pipeline Based on Procedural Parking Scenario Synthetic Data Generation,2025,10.4271/2025-01-8060,L,False,,https://doi.org/10.4271/2025-01-8060
+A0690,End-to-End Autonomous Parking Method Fusing CoViT Visual Encoding and State Transition-Assisted SAC,2026,10.1109/CIS-RAM71614.2026.11668477,L,False,,https://doi.org/10.1109/CIS-RAM71614.2026.11668477
+A0691,Enhanced algorithm for autonomous parallel parking of a car-like mobile robot,2016,10.1109/IMCET.2016.7777450,G,False,,https://doi.org/10.1109/IMCET.2016.7777450
+A0692,Enhancement of Automated Guided Vehicle System for Heavy Trucks,2020,10.1109/ICEENG45378.2020.9171726,G,False,,https://doi.org/10.1109/ICEENG45378.2020.9171726
+A0694,EGSI-PPO: An Evolutionary-Guided Self-Imitation Reinforcement Learning Framework for Autonomous Parking,2026,10.1111/exsy.70240,L,True,VIII.B,https://doi.org/10.1111/exsy.70240
+A0695,Fast numerical solution of optimal control problems for switched systems: An application to path planning,2020,10.1109/CDC42340.2020.9304280,S,True,IV.B,https://doi.org/10.1109/CDC42340.2020.9304280
+A0696,FPGA-based autonomous parking of a car-like robot using Fuzzy Logic Control,2012,10.1109/ICECS.2012.6463759,K,False,,https://doi.org/10.1109/ICECS.2012.6463759
+A0697,From operational to tactical driving: A hybrid learning approach for autonomous vehicles,2008,10.1109/ICARCV.2008.4795533,L,False,,https://doi.org/10.1109/ICARCV.2008.4795533
+A0698,FSS-BEV: Future-Step Sparse BEV Memory for Target Point Forecasting in Automated Parking,2026,10.1109/TVT.2026.3745916,L,True,VIII.D,https://doi.org/10.1109/TVT.2026.3745916
+A0699,Full-Dimensional Collision Avoidance of Autonomous Vehicles Using Sequence Convex Programming,2023,10.23919/CCC58697.2023.10240006,O,False,,https://doi.org/10.23919/CCC58697.2023.10240006
+A0700,Fusion of improved RRT and dynamic window algorithms for automatic parking path planning,2026,10.1177/09544070251366153,S,False,,https://doi.org/10.1177/09544070251366153
+A0701,Fuzzy logic approach to autonomous car parking using MATLAB,2005,10.1109/CONIEL.2005.41,K,False,,https://doi.org/10.1109/CONIEL.2005.41
+A0702,Fuzzy parking manoeuvres of wheeled mobile robots,2007,10.1109/NAFIPS.2007.383811,K,False,,https://doi.org/10.1109/NAFIPS.2007.383811
+A0703,Fuzzylot II: A novel soft computing approach to the realisation of autonomous driving manoeuvres for intelligent vehicles,2002,,L,False,,https://www.scopus.com/pages/publications/2342420425?origin=resultslist
+A0704,Game-Based Autonomous Parking System using Proximal Policy Optimization with Reward Shaping,2026,10.1109/ICBIR69932.2026.11584904,L,False,,https://doi.org/10.1109/ICBIR69932.2026.11584904
+A0705,Research on parallel parking path planning and tracking control of unmanned vehicles,2023,10.1177/17483026231164932,O,False,,https://doi.org/10.1177/17483026231164932
+A0706,Geometric Path Plans for Perpendicular Parking Based on Clothoid Curve,2023,10.1109/SMC-IoT62253.2023.00036,G,False,,https://doi.org/10.1109/SMC-IoT62253.2023.00036
+A0707,Global positioning system-based vehicle control for automated parking,2006,10.1243/095440705X69669,G,False,,https://doi.org/10.1243/095440705X69669
+A0709,GPS-based automatic driving control in local area with course of large curvature and parking space,2004,10.1080/00423110412331291544,F,False,,https://doi.org/10.1080/00423110412331291544
+A0710,GPS-free Stabilization Control for Autonomous Vehicle without Parking Space Marking: Simulation and Experiment,2023,10.1109/CFASTA57821.2023.10243355,G,False,,https://doi.org/10.1109/CFASTA57821.2023.10243355
+A0711,Guidance based autonomous parking assistant,2010,10.1109/ICINDMA.2010.5538306,F,False,,https://doi.org/10.1109/ICINDMA.2010.5538306
+A0712,Guided-TargetTree-Hybrid_A∗ Path Planning Algorithm for Vertical Parking,2023,10.1109/CEI60616.2023.10527966,S,False,,https://doi.org/10.1109/CEI60616.2023.10527966
+A0713,Hierarchical Reinforcement Learning for Autonomous Parking Based on Kinematic Constraints,2024,10.1109/ROBIO64047.2024.10907532,L,False,,https://doi.org/10.1109/ROBIO64047.2024.10907532
+A0714,Hierarchical Spatio-Temporal Trajectory Planning for Autonomous Parking via Differential Flatness and its Real Vehicle Validation,2026,10.1109/CCDC69976.2026.11560324,O,False,,https://doi.org/10.1109/CCDC69976.2026.11560324
+A0715,Highly Accurate Positioning Method for Car-Like Robots Utilizing a Monocular Camera and QR Code Tracking,2022,10.1109/ROSE56499.2022.9977425,G,False,,https://doi.org/10.1109/ROSE56499.2022.9977425
+A0716,Human-in-the-loop pose control of a non-holonomic vehicle,2006,10.1109/ROBOT.2006.1642307,O,False,,https://doi.org/10.1109/ROBOT.2006.1642307
+A0717,Human-Like Reverse Parking using Deep Reinforcement Learning with Attention Mechanism,2024,10.1109/IV55156.2024.10588759,L,False,,https://doi.org/10.1109/IV55156.2024.10588759
+A0719,Hybrid Fuzzy Logic Controller for optimized autonomous parking,2013,10.1109/ACC.2013.6579834,K,False,,https://doi.org/10.1109/ACC.2013.6579834
+A0720,Hybrid Reinforcement Learning-based Path Planner for Narrow Vertical Parking Scenarios,2025,10.1109/ICIIBMS66230.2025.11316760,L,False,,https://doi.org/10.1109/ICIIBMS66230.2025.11316760
+A0721,A reinforcement learning-based reverse-parking system for autonomous vehicles,2025,10.1049/itr2.12614,L,False,,https://doi.org/10.1049/itr2.12614
+A0722,IM Planner: Efficient Path Planner Based on Incremental Patch Map in Unknown Environment,2025,10.1109/TIM.2025.3547534,S,True,IV.C,https://doi.org/10.1109/TIM.2025.3547534
+A0723,Image-based fuzzy control of a car-like mobile robot for parking problems,2016,10.1109/ICMA.2016.7558614,K,True,VI,https://doi.org/10.1109/ICMA.2016.7558614
+A0724,Implementation of a parking state machine on vision-based auto parking systems for perpendicular parking scenarios,2019,10.1109/CoDIT.2019.8820634,K,False,,https://doi.org/10.1109/CoDIT.2019.8820634
+A0725,Implementation of autonomous fuzzy garage-parking control by an FPGA-based car-like mobile robot using infrared sensors,2003,,K,False,,https://www.scopus.com/pages/publications/0345327656?origin=resultslist
+A0726,Implementation of human-like driving skills by autonomous fuzzy behavior control on an FPGA-based car-like mobile robot,2003,10.1109/TIE.2003.817490,K,True,VI,https://doi.org/10.1109/TIE.2003.817490
+A0728,Integrated automatic parking path planning and trajectory tracking optimization method,2025,10.1177/01423312241282832,O,False,,https://doi.org/10.1177/01423312241282832
+A0729,Intelligent Parallel Parking Using Adaptive Neuro-Fuzzy Inference System Based on Fuzzy C-Means Clustering Algorithm,2017,10.4271/2018-01-5029,L,False,,https://doi.org/10.4271/2018-01-5029
+A0730,Intelligent algorithm for parallel self-parking assist of a mobile robot,2012,10.1109/CERMA.2012.14,G,False,,https://doi.org/10.1109/CERMA.2012.14
+A0731,Intelligent Fuzzy Obstacle Avoidance System for Autonomous Vehicle Parking,2022,10.1109/ICCMA56665.2022.10011609,K,False,,https://doi.org/10.1109/ICCMA56665.2022.10011609
+A0734,Intelligent Parking Path Planning Based on Ackermann Steering,2023,10.1109/ICI3C60830.2023.00023,G,False,,https://doi.org/10.1109/ICI3C60830.2023.00023
+A0735,Intelligent vehicle perpendicular parking path planning and tracking control,2022,10.1109/ISoIRS57349.2022.00026,G,False,,https://doi.org/10.1109/ISoIRS57349.2022.00026
+A0736,Experimental Test of Artificial Potential Field-Based Automobiles Automated Perpendicular Parking,2016,10.1155/2016/2306818,F,True,VII.A,https://doi.org/10.1155/2016/2306818
+A0737,Interval-wise Collision Avoidance for Autonomous Vehicles in Polygonal Domains,2026,10.1109/TVT.2026.3736614,O,True,V.A,https://doi.org/10.1109/TVT.2026.3736614
+A0738,iPPSys: A Parallel Parking System for Path Planning and Tracking Based on Multi-Obstacle Analysis and Model Predictive Control,2025,10.1109/E-CARGO65996.2025.11139336,G,False,,https://doi.org/10.1109/E-CARGO65996.2025.11139336
+A0740,Automatic Parking Path Planning Based on Ant Colony Optimization and the Grid Method,2021,10.1155/2021/8592558,S,False,,https://doi.org/10.1155/2021/8592558
+A0741,Learning to drive the human way: a step towards intelligent vehicles,2008,10.1504/IJVAS.2008.016477,L,False,,https://doi.org/10.1504/IJVAS.2008.016477
+A0742,Design and Simulation Study of an Intelligent Parking System Based on MATLAB,2026,10.1016/j.procs.2026.08.173,O,False,,https://doi.org/10.1016/j.procs.2026.08.173
+A0743,An Anti-Y-shaped efficient parking path planning method for restricted areas,2026,10.1016/j.robot.2026.105618,S,False,,https://doi.org/10.1016/j.robot.2026.105618
+A0744,Manoeuvring in nonholonomic industrial-like electrical vehicles,2002,,G,False,,https://www.scopus.com/pages/publications/0036949089?origin=resultslist
+A0745,Research and Implementation of Automatic Fuzzy Garage Parking System Based on FPGA,2016,10.1051/matecconf/20167507004,K,False,,https://doi.org/10.1051/matecconf/20167507004
+A0746,Micro-vehicle-based automatic parking path planning,2018,10.1109/RCAR.2018.8621775,S,False,,https://doi.org/10.1109/RCAR.2018.8621775
+A0747,Microcontroller based automatic parking system,2012,10.1109/ICMLC.2012.6359468,G,False,,https://doi.org/10.1109/ICMLC.2012.6359468
+A0748,Minimum Energy-Time Optimal Control of Wheeled Mobile Robots: Application to Parallel Parking,2022,10.23919/ACC53348.2022.9867722,G,False,,https://doi.org/10.23919/ACC53348.2022.9867722
+A0750,Model predictive parking control for nonholonomic vehicles using time-state control form,2013,10.23919/ecc.2013.6669522,O,True,V.C,https://doi.org/10.23919/ecc.2013.6669522
+A0752,Model predictive parking control with on-line path generations and multiple switching motions,2015,10.1109/CCA.2015.7320716,O,False,,https://doi.org/10.1109/CCA.2015.7320716
+A0753,Modeling parallel parking a car,2008,10.1134/S1064230708060063,G,False,,https://doi.org/10.1134/S1064230708060063
+A0754,Modelling autonomous perpendicular parking procedure for car-like robot Avrora Unior in Gazebo simulator,2022,10.1109/ICCT56057.2022.9976618,G,False,,https://doi.org/10.1109/ICCT56057.2022.9976618
+A0755,Modified Hybrid A∗ Collision-Free Path-Planning for Reverse Parking a Vehicle in Tight Spaces,2026,10.4271/2026-01-0046,S,False,,https://doi.org/10.4271/2026-01-0046
+A0756,Motion Planning for Control-Affine Systems by Geometric Heat Flow with Fine-Tuning,2024,10.1109/ICUS61736.2024.10840103,O,False,,https://doi.org/10.1109/ICUS61736.2024.10840103
+A0757,Motion planning for unicycle and car-like robots,1996,10.1080/00207729608929278,S,False,,https://doi.org/10.1080/00207729608929278
+A0758,Multi-Objective Evolutionary Algorithm - Assisted automated parallelparking,2008,10.1109/CEC.2008.4631361,K,False,,https://doi.org/10.1109/CEC.2008.4631361
+A0759,Multi-Task Trajectory Planning of Autonomous Mining Trucks Based on Hierarchical Reinforcement Learning,2025,10.1109/ICUS66297.2025.11295855,L,False,,https://doi.org/10.1109/ICUS66297.2025.11295855
+A0760,Multifunctional intelligent autonomous parking controllers for carlike mobile robots,2010,10.1109/TIE.2009.2033093,K,True,VI,https://doi.org/10.1109/TIE.2009.2033093
+A0761,Navigation controller design using fuzzy logic theory for vehicle parallel automatic parking,2016,,K,False,,https://www.scopus.com/pages/publications/85020136217?origin=resultslist
+A0762,Near-optimal energy fuzzy parking of mobile robots,2009,10.1109/IEEEGCC.2009.5734288,L,False,,https://doi.org/10.1109/IEEEGCC.2009.5734288
+A0763,Neural Programming: Towards adaptive control in Cyber-Physical Systems,2015,10.1109/CDC.2015.7403319,L,False,,https://doi.org/10.1109/CDC.2015.7403319
+A0764,Neuro-fuzzy based system for autonomous vehicle parking in the dynamic environment,2021,10.1109/iSES52644.2021.00048,L,False,,https://doi.org/10.1109/iSES52644.2021.00048
+A0766,New techniques for genetic development of a class of fuzzy controllers,1998,10.1109/5326.661094,L,False,,https://doi.org/10.1109/5326.661094
+A0767,Numerical-symbolic duality: A formal approach,1991,,K,False,,https://www.scopus.com/pages/publications/0026376194?origin=resultslist
+A0768,Obstacle avoidance parking based on improved deep reinforcement learning SAC algorithm,2024,10.1109/CAC63892.2024.10864486,L,False,,https://doi.org/10.1109/CAC63892.2024.10864486
+A0769,Optimal path planning for unmanned ground vehicles using potential field method and optimal control method,2018,10.1504/ijvp.2018.088780,O,False,,https://doi.org/10.1504/ijvp.2018.088780
+A0770,Optimal Trajectory Planning with Collision Avoidance for Autonomous Vehicle Maneuvering,2025,10.1137/1.9781611978742.1,O,False,,https://doi.org/10.1137/1.9781611978742.1
+A0771,Optimal control synthesis for group of robots by multilayer network operator,2016,10.1109/CoDIT.2016.7593538,L,False,,https://doi.org/10.1109/CoDIT.2016.7593538
+A0772,Optimal motion control for multi-robot system by multilayer network operator,2016,10.1109/ICIEA.2016.7603947,L,False,,https://doi.org/10.1109/ICIEA.2016.7603947
+A0773,Optimal parking research based on path and power optimization,2023,10.1109/EEBDA56825.2023.10090572,O,False,,https://doi.org/10.1109/EEBDA56825.2023.10090572
+A0774,Parallel parking a car-like robot using fuzzy gain scheduling,1999,,K,True,VI,https://www.scopus.com/pages/publications/0033349142?origin=resultslist
+A0775,Parallel Parking and Parking Assist System for Autonomous and Semi-Autonomous Vehicles,2022,10.1109/ICRITO56286.2022.9964917,G,False,,https://doi.org/10.1109/ICRITO56286.2022.9964917
+A0776,Parallel parking with curvature and nonholonomic constraints,1992,10.1109/IVS.1992.252283,G,False,,https://doi.org/10.1109/IVS.1992.252283
+A0777,ParkFormer: A Transformer-Based Parking Policy with Goal Embedding and Pedestrian-Aware Control,2025,10.1109/ITSC60802.2025.11423644,L,True,VIII.D,https://doi.org/10.1109/ITSC60802.2025.11423644
+A0778,Parking Path Planning Based on Combination of Reeds-Shepp Curve and A-Star Algorithm,2022,10.4271/2022-01-7024,S,False,,https://doi.org/10.4271/2022-01-7024
+A0780,Parking a vision-guided automobile vehicle,1994,,L,False,,https://www.scopus.com/pages/publications/0028730757?origin=resultslist
+A0781,Parking control based on nonlinear trajectory control for low speed vehicles,1991,,F,False,,https://www.scopus.com/pages/publications/0026275230?origin=resultslist
+A0782,Parking Path Planning Algorithm for Mine Rubber Tire Vehicle Based on Single-step Sampling,2024,10.23919/CCC63176.2024.10661957,S,False,,https://doi.org/10.23919/CCC63176.2024.10661957
+A0784,Parking Path Planning Improvement Strategy Based on AI and Functional Safety,2025,10.1109/IICSPI66775.2025.11437705,L,False,,https://doi.org/10.1109/IICSPI66775.2025.11437705
+A0785,ParkingScenes: A Structured Dataset for End-to-End Autonomous Parking in Simulation Scenes,2025,10.1109/CAC67268.2025.11486967,L,False,,https://doi.org/10.1109/CAC67268.2025.11486967
+A0786,ParkingTransformer: Language-Guided End-to-End Trajectory Planning for Autonomous Parking,2026,10.1109/JIOT.2026.3738880,L,True,VIII.D,https://doi.org/10.1109/JIOT.2026.3738880
+A0787,ParkingWorld: End-to-End Autonomous Parking Reinforcement Learning From Corrective Experience in 3DGS Simulation,2026,10.1109/LRA.2026.3747587,L,True,VIII.D,https://doi.org/10.1109/LRA.2026.3747587
+A0788,Path Planning Algorithm of Automatic Perpendicular Parking in Constrained Parking Space,2021,10.4271/2021-01-0911,G,False,,https://doi.org/10.4271/2021-01-0911
+A0789,Path Planning and Robust Path Tracking Control of an Automated Parallel Parking Maneuver,2024,10.4271/2024-01-2558,O,False,,https://doi.org/10.4271/2024-01-2558
+A0790,Path Planning Method for Perpendicular Parking Based on Vehicle Kinematics Model Using MPC Optimization,2022,10.4271/2022-01-0085,G,False,,https://doi.org/10.4271/2022-01-0085
+A0791,Path-tracking and parking manoeuvre control of an industrial tricycle robot,2005,10.2316/journal.206.2005.4.206-2905,K,False,,https://doi.org/10.2316/journal.206.2005.4.206-2905
+A0792,Path Planning based on Clothoid for Autonomous Valet Parking,2020,10.1109/ICCWAMTIP51612.2020.9317391,G,False,,https://doi.org/10.1109/ICCWAMTIP51612.2020.9317391
+A0793,Path planning for automatic parking based on improved Hybrid A∗ algorithm,2021,10.1109/CVCI54083.2021.9661197,S,False,,https://doi.org/10.1109/CVCI54083.2021.9661197
+A0794,Path planning for cognitive vehicles using risk maps,2008,10.1109/IVS.2008.4621290,S,False,,https://doi.org/10.1109/IVS.2008.4621290
+A0795,Path planning for unmanned ground vehicle in urban parking area,2011,,S,False,,https://www.scopus.com/pages/publications/84856549481?origin=resultslist
+A0798,Application of intelligent control to autonomous search of parking place and parking of vehicles,2005,10.1049/PBCE070E_ch12,K,False,,https://doi.org/10.1049/PBCE070E_ch12
+A0799,Plotting Vehicle Trajectories in Assisted Parking,2022,10.3103/S1068798X22030261,S,False,,https://doi.org/10.3103/S1068798X22030261
+A0800,Point Stabilization of Nonholonomic Mobile Robot by Bézier Smooth Subline Constraint Nonlinear Model Predictive Control,2021,10.1109/TMECH.2020.3014967,O,False,,https://doi.org/10.1109/TMECH.2020.3014967
+A0801,Precise Control for Deep Driving using Dual Critic based DRL Approaches,2021,10.1109/IVWorkshops54471.2021.9669204,L,False,,https://doi.org/10.1109/IVWorkshops54471.2021.9669204
+A0802,Predictive control strategy for driving of intelligent vehicle system against the parking slots,2021,10.1109/ICICCS51141.2021.9432362,O,False,,https://doi.org/10.1109/ICICCS51141.2021.9432362
+A0804,RAFT: Regularized Adversarial Fine-Tuning to Enhance Deep Reinforcement Learning for Self-Parking,2025,10.1109/LSENS.2025.3600982,L,True,VIII.B,https://doi.org/10.1109/LSENS.2025.3600982
+A0805,Reactive parking control of nonholonomic vehicles via a fuzzy learning automaton,2001,10.1049/ip-cta:20010199,K,False,,https://doi.org/10.1049/ip-cta:20010199
+A0806,Real-time Autonomous Vehicle Navigation under Unknown Dynamics,2023,10.1109/ITSC57777.2023.10421962,S,False,,https://doi.org/10.1109/ITSC57777.2023.10421962
+A0807,Real-Time Model Predictive Control of Vehicles with Convex-Polygon-Aware Collision Avoidance in Tight Spaces,2025,10.1109/ITSC60802.2025.11423107,O,True,V.A,https://doi.org/10.1109/ITSC60802.2025.11423107
+A0808,Real-Time Motion Planning Framework for Autonomous Vehicles with Learned Committed Trajectory Distribution,2023,10.1109/IROS55552.2023.10342292,L,False,,https://doi.org/10.1109/IROS55552.2023.10342292
+A0809,Real-time optimization control for parking a vehicle automatically,2001,10.1109/IVEC.2001.961733,O,False,,https://doi.org/10.1109/IVEC.2001.961733
+A0810,Real-time optimization for parallel-parking control of four-wheeled vehicles,2008,10.1109/SICE.2008.4654761,O,False,,https://doi.org/10.1109/SICE.2008.4654761
+A0811,Realization of automatic parking task based on hybrid affine system modeling,2006,10.1109/SICE.2006.315284,G,False,,https://doi.org/10.1109/SICE.2006.315284
+A0812,REAP: Reinforcement-Learning End-to-End Autonomous Parking With Gaussian Splatting Simulator for Real2Sim2Real Transfer,2026,10.1109/TITS.2026.3731381,L,True,VIII.D,https://doi.org/10.1109/TITS.2026.3731381
+A0813,Rearview camera based parking assist system with voice guidance,2002,10.4271/2002-01-0759,G,False,,https://doi.org/10.4271/2002-01-0759
+A0814,Reeds-Shepp Path Planning with a Heuristic Cost Function for Autonomous Parking,2025,10.1109/ICCE-Asia67487.2025.11263680,G,False,,https://doi.org/10.1109/ICCE-Asia67487.2025.11263680
+A0815,Reinforcement Learning Based Parking Space Egress for Autonomous Driving,2024,10.4271/2024-26-0088,L,False,,https://doi.org/10.4271/2024-26-0088
+A0816,Reinforcement Learning-based Autonomous Parking with Expert Demonstrations,2023,10.1109/CVCI59596.2023.10397136,L,False,,https://doi.org/10.1109/CVCI59596.2023.10397136
+A0817,Research on adaptive multi segment arc parking path fitting algorithm,2023,10.1109/ICCECE58074.2023.10135269,G,False,,https://doi.org/10.1109/ICCECE58074.2023.10135269
+A0818,Research on Addressing Problem Based on Optimal Parking Model,2023,10.1109/CSMIS60634.2023.00088,G,False,,https://doi.org/10.1109/CSMIS60634.2023.00088
+A0819,Research on automatic parking assistant system based on path planning,2023,10.1109/ICTIS60134.2023.10243668,G,False,,https://doi.org/10.1109/ICTIS60134.2023.10243668
+A0820,Research on Automatic Parking Motion Control Based on A Variable Radius Reeds-Shepp Method,2024,10.1109/CVCI63518.2024.10830040,G,False,,https://doi.org/10.1109/CVCI63518.2024.10830040
+A0821,Research on Automatic Parking Path Planning Based on Bidirectional Hybrid A-Star Algorithm,2024,10.1109/IFEEA64237.2024.10878513,S,False,,https://doi.org/10.1109/IFEEA64237.2024.10878513
+A0822,Research on complex parking model with multiple obstacles for automated driving,2025,10.1109/IoTAAI66837.2025.11213064,O,False,,https://doi.org/10.1109/IoTAAI66837.2025.11213064
+A0823,Research on Path Planning for Automatic Parking Based on RRT∗ Algorithm,2023,10.1109/AEECA59734.2023.00096,G,False,,https://doi.org/10.1109/AEECA59734.2023.00096
+A0824,Research on the optimization method of automatic parking trajectory based on safety corridor,2025,10.1201/9781003470083-20,O,False,,https://doi.org/10.1201/9781003470083-20
+A0825,Research on Three Parking Methods Based on Autonomous Driving,2023,10.1109/AEECA59734.2023.00168,G,False,,https://doi.org/10.1109/AEECA59734.2023.00168
+A0826,Reverse parking a car-like mobile robot with deep reinforcement learning and preview control,2019,10.1109/CCWC.2019.8666613,L,False,,https://doi.org/10.1109/CCWC.2019.8666613
+A0827,Reward-Augmented Reinforcement Learning for Continuous Control in Precision Autonomous Parking via Policy Optimization Methods,2026,10.1109/TVT.2026.3676611,L,True,VIII.B,https://doi.org/10.1109/TVT.2026.3676611
+A0828,RL-OGM-Parking: Lidar OGM-Based Hybrid Reinforcement Learning Planner for Autonomous Parking,2025,10.1109/ICRA55743.2025.11128703,L,True,VIII.C,https://doi.org/10.1109/ICRA55743.2025.11128703
+A0829,Road Boundary Modeling for Autonomous Bus Docking Subject to Rectangular Geometry Constraints,2021,10.23919/ECC54610.2021.9655190,O,False,,https://doi.org/10.23919/ECC54610.2021.9655190
+A0830,Robust automatic parking without odometry using an evolutionary fuzzy logic controller,2008,,L,False,,https://www.scopus.com/pages/publications/45149125647?origin=resultslist
+A0832,Autonomous vehicle parking using hybrid artificial intelligent approach,2009,10.1007/s10846-009-9319-9,S,False,,https://doi.org/10.1007/s10846-009-9319-9
+A0833,A Unified Optimal Plan-control Method Addressing Arbitrary Lots for Parking Autonomous Vehicle,2026,10.1007/s12239-026-00463-5,S,False,,https://doi.org/10.1007/s12239-026-00463-5
+A0834,Application Analysis of Time Elastic Band Algorithm in Local Path Planning of Driverless Car,2025,10.1007/s13177-025-00518-4,O,False,,https://doi.org/10.1007/s13177-025-00518-4
+A0835,Safety Trajectory Planning for Autonomous Vehicles in Unstructured Narrow Environments: A Perception Error Compatible Approach,2025,10.1109/IV64158.2025.11097593,O,False,,https://doi.org/10.1109/IV64158.2025.11097593
+A0836,Self-configuration of waypoints for docking maneuvers of flexible automated guided vehicles,2013,10.1109/TASE.2013.2240386,O,True,V.C,https://doi.org/10.1109/TASE.2013.2240386
+A0837,Self-Parking Car Simulation using Reinforcement Learning Approach for Moderate Complexity Parking Scenario,2020,10.1109/ECTI-CON49241.2020.9158298,L,False,,https://doi.org/10.1109/ECTI-CON49241.2020.9158298
+A0838,Self-trained automated parking system,2004,10.1109/ICARCV.2004.1468981,L,True,VIII.A,https://doi.org/10.1109/ICARCV.2004.1468981
+A0840,Setpoint Control for Wheeled Mobile Robots Using Geometry-Conforming Model Predictive Controllers,2027,10.1007/978-3-032-29127-1_45,O,False,,https://doi.org/10.1007/978-3-032-29127-1_45
+A0841,SEVA3D: Using artificial neural networks to autonomous vehicle parking control,2006,,L,False,,https://www.scopus.com/pages/publications/40649111633?origin=resultslist
+A0842,Forward and backward chain-code representation for motion planning of cars,2004,10.1142/S0218001404003770,S,False,,https://doi.org/10.1142/S0218001404003770
+A0843,Skill-based visual parking control using neural and fuzzy networks,1995,,L,True,VIII.A,https://www.scopus.com/pages/publications/0029511217?origin=resultslist
+A0845,Solution for Autonomous Vehicle Parking,2021,10.1109/ELMAR52657.2021.9550834,K,False,,https://doi.org/10.1109/ELMAR52657.2021.9550834
+A0846,Trajectory planning for mobile car-like robot navigation in an extra-road environment,2010,10.4028/www.scientific.net/SSP.166-167.215,F,False,,https://doi.org/10.4028/www.scientific.net/SSP.166-167.215
+A0848,Strategic Creation and Placement of Landmarks for Robot Navigation in a Partially-known Environment,2020,10.1109/CSDE50874.2020.9411583,F,False,,https://doi.org/10.1109/CSDE50874.2020.9411583
+A0849,Study on Robust Motion Planning Method for Automatic Parking Assist System Based on Neural Network and Tree Search,2019,10.4271/2019-01-5059,L,False,,https://doi.org/10.4271/2019-01-5059
+A0850,Study on Automated Alignment Methods for Electric Vehicles Wireless Charging,2022,10.1109/CMAEE58250.2022.00038,F,False,,https://doi.org/10.1109/CMAEE58250.2022.00038
+A0851,Successive Convex Approximation-Based Fast Collision-Free Motion Planning Framework for Autonomous Parking,2025,10.1109/DDCLS66240.2025.11065169,O,False,,https://doi.org/10.1109/DDCLS66240.2025.11065169
+A0852,SWIRL: A sequential windowed inverse reinforcement learning algorithm for robot tasks with delayed rewards,2019,10.1177/0278364918784350,L,False,,https://doi.org/10.1177/0278364918784350
+A0853,Tackling Narrow-Space Parallel Parking: Reeds-Shepp-integrated Reinforcement Learning with Learnable Cost Heuristic,2026,10.1109/IV66570.2026.11623920,L,True,VIII.C,https://doi.org/10.1109/IV66570.2026.11623920
+A0854,Theory and experiments on automatic parking systems,2004,10.1109/ICARCV.2004.1468953,G,False,,https://doi.org/10.1109/ICARCV.2004.1468953
+A0855,Time-optimal feedback control of a non-holonomic vehicle using neural networks,2002,10.1109/ICARCV.2002.1234987,L,False,,https://doi.org/10.1109/ICARCV.2002.1234987
+A0856,Towards Driving and Parking Integration: A Holistic Planning Framework for Automated Valet Parking with Optimized Efficiency,2023,10.1109/ITSC57777.2023.10422623,O,False,,https://doi.org/10.1109/ITSC57777.2023.10422623
+A0857,Trajectory generation and feedforward control for parking a car,2006,10.1109/CACSD-CCA-ISIC.2006.4776641,F,False,,https://doi.org/10.1109/CACSD-CCA-ISIC.2006.4776641
+A0859,Trajectory Planning and Control of Car-Like Robot in Dynamic Environment,2025,10.1109/IEEECONF65522.2025.11137132,O,False,,https://doi.org/10.1109/IEEECONF65522.2025.11137132
+A0860,Travelling experiment of an autonomous mobile robot for a flush parking,1993,,K,False,,https://www.scopus.com/pages/publications/0027286813?origin=resultslist
+A0861,Turning Standard Line (TSL) Based Path Planning Algorithm for Narrow Parking Lots,2015,10.4271/2015-01-0298,G,False,,https://doi.org/10.4271/2015-01-0298
+A0862,Two segments (Plus) path planning of automatic parking assist system for 4WS vehicles,2019,10.1115/DSCC2019-9005,G,False,,https://doi.org/10.1115/DSCC2019-9005
+A0863,Two-Stage Dichotomy Hybrid A∗ for Path Planning of Unmanned Mining Trucks in Large-Scale Open-Pit Mine,2024,10.1109/AIM55361.2024.10637142,S,False,,https://doi.org/10.1109/AIM55361.2024.10637142
+A0864,Use of convolutional neural networks for autonomous driving maneuver,2021,10.1109/ComRob53312.2021.9628491,L,False,,https://doi.org/10.1109/ComRob53312.2021.9628491
+A0865,Valet parking neural network,1992,10.1109/ETFA.1992.683266,F,False,,https://doi.org/10.1109/ETFA.1992.683266
+A0866,Vehicle parking path planning optimization and following control: A novel curve,2025,10.1177/09544062251351902,G,False,,https://doi.org/10.1177/09544062251351902
+A0867,Vehicle path planning with maximizing safe margin for driving using Lagrange multipliers,2013,10.1109/IVS.2013.6629466,L,False,,https://doi.org/10.1109/IVS.2013.6629466
+A0868,Vision and Dead Reckoning-based End-to-End Parking for Autonomous Vehicles,2018,10.1109/IVS.2018.8500558,L,True,VIII.D,https://doi.org/10.1109/IVS.2018.8500558
+A0869,Rule-based incremental controllers: an open door to learning behaviors,1992,,K,False,,https://www.scopus.com/pages/publications/0027063289?origin=resultslist
+A0870,Fuzzy controlled parking robot,1992,,K,False,,https://www.scopus.com/pages/publications/0027073669?origin=resultslist
+A0871,Automatic Parking via Bidirectional Planning with Model Predictive Control,2025,,O,False,,https://www.scopus.com/pages/publications/105033965444?origin=resultslist
+A0873,Automatic parallel parking of car-like robots,2006,,K,False,,https://www.scopus.com/pages/publications/33745132425?origin=resultslist
+A0874,Intelligent vehicle survey and applications,2009,10.3233/978-1-58603-936-3-205,L,False,,https://doi.org/10.3233/978-1-58603-936-3-205
+A0876,A path generation algorithm for four-wheeled vehicle in automatic parking System,2005,,G,False,,https://www.scopus.com/pages/publications/84873572764?origin=resultslist
+A0877,Effective path planning methods for parking autonomous vehicles,2008,,G,False,,https://www.scopus.com/pages/publications/84878160350?origin=resultslist
+A0879,On the development of autonomous car-like vehicles,2009,,F,False,,https://www.scopus.com/pages/publications/84904304347?origin=resultslist
+A0880,Motion planning strategy for an auto parking system,2010,,K,False,,https://www.scopus.com/pages/publications/84907381621?origin=resultslist
+A0881,Investigation of mobile robot time optimal trajectories under state dependent constraints,2019,,G,False,,https://www.scopus.com/pages/publications/85068174331?origin=resultslist
+A0882,Parking guidance system,2011,10.4271/2011-26-0095,G,False,,https://doi.org/10.4271/2011-26-0095
+A0884,Automatic vertical parking steering control based on fuzzy control and extended Kalman Filter,2016,10.1201/b19362-22,K,False,,https://doi.org/10.1201/b19362-22

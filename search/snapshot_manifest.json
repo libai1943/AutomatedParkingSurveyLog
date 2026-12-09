@@ -1,0 +1,27 @@
+{
+  "database": "Scopus Documents",
+  "query_execution_date": "2026-11-16",
+  "query_execution_timezone": "Asia/Shanghai",
+  "publication_year_bounds": null,
+  "retrieval_snapshot_count": 13561,
+  "query_file": "search/scopus_query.txt",
+  "raw_file": "data/01_scopus_raw_13561.csv",
+  "query_sha256": "f854ac459087334d8e761ec1f5c53fc7b33667decd6bbdec0de635b63b15d4b1",
+  "raw_csv_sha256": "3c2c28108fb34fb1e89aab0ce2d29d8a8d27ff2c5715176e613002fefa08e454",
+  "displayed_flow": [
+    13561,
+    805,
+    167
+  ],
+  "flow_units": [
+    "retrieval records",
+    "retained corpus entries",
+    "studies selected for detailed manuscript discussion"
+  ],
+  "date_interpretation": "Execution date identifies the saved database snapshot. It is not a publication-date upper-bound filter and cannot recreate historical indexing through a current date-filtered query.",
+  "eligibility_process": "Terminal parking motion generation for rigid nonholonomic ground vehicles, judged from title/abstract and available material, with language, identity and version checks.",
+  "retained_corpus_file": "figures/figure1/data/corpus_805.csv",
+  "narrative_selection_file": "narrative/selected167.csv",
+  "final_eligibility_file": "data/02_final_eligibility_13561.csv",
+  "corpus_evidence_file": "data/03_corpus_805_evidence.csv"
+}

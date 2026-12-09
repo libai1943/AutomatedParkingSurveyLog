@@ -1,0 +1,20 @@
+{
+  "publications": 805,
+  "all_identified_authors": 2342,
+  "all_coauthor_pairs": 5676,
+  "all_components": 474,
+  "label_threshold": 3,
+  "named_authors": 152,
+  "displayed_nodes": 703,
+  "displayed_edges": 2136,
+  "displayed_components": 59,
+  "display_rule": "Connected components containing at least one author with three or more corpus publications; all coauthors in each displayed component remain as nodes.",
+  "page_size_points": [
+    516,
+    267
+  ],
+  "label_overlaps": [],
+  "minimum_label_font_points": 4.9,
+  "publication_credit": "One credit per distinct author per retained publication. Edge weight is the count of shared retained publications.",
+  "layout_seed": 20261123
+}

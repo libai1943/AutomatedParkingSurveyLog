@@ -1,0 +1,22 @@
+(
+(
+  TITLE((autonom* OR automat* OR robot*) W/3 parking)
+  OR TITLE-ABS-KEY(
+    (parking OR unparking) AND
+    (
+      (((path* OR trajector* OR motion OR maneuver* OR manoeuv*) W/5 (planning OR planner* OR optim* OR generat* OR construct* OR smooth*)) OR "steering function*" OR "steering method*" OR (steer* W/3 (nonholonomic OR "non-holonomic")) OR (("collision avoidance" OR "obstacle avoidance") AND optim*))
+      OR ((parking W/3 (planning OR planner* OR maneuver* OR manoeuv*)) AND (autonom* OR automat* OR robot* OR "unmanned ground vehicle*"))
+      OR ((control* OR navigat* OR fuzzy) AND (steer* OR kinematic* OR nonholonomic OR "non-holonomic" OR path* OR trajector* OR maneuver* OR manoeuv* OR movement* OR route* OR dock* OR pose OR posture))
+      OR (("reinforcement learning" OR "imitation learning" OR "end-to-end") AND (action* OR polic* OR steer* OR motion OR trajector*))
+    )
+  )
+)
+OR
+(TITLE-ABS-KEY((vehicle* OR car OR cars OR automobile* OR "mobile robot*" OR "wheeled robot*" OR "autonomous system*" OR {driving}) AND (((path* OR trajector* OR motion OR maneuver* OR manoeuv*) W/5 (planning OR planner* OR optim* OR generat* OR construct* OR smooth*)) OR "steering function*" OR "steering method*" OR (steer* W/3 (nonholonomic OR "non-holonomic")) OR (("collision avoidance" OR "obstacle avoidance") AND optim*)) AND (nonholonomic OR "non-holonomic" OR "car-like" OR carlike OR Ackermann)) OR (TITLE(planning OR planner* OR maneuver* OR manoeuv* OR ((path* OR trajector* OR motion) W/3 (optim* OR generat* OR construct* OR smooth*)) OR "collision avoidance" OR "obstacle avoidance" OR "steering function*" OR "steering method*") AND TITLE-ABS-KEY((vehicle* OR car OR cars OR automobile* OR "mobile robot*" OR "wheeled robot*" OR "autonomous system*" OR {driving}) AND (((path* OR trajector* OR motion OR maneuver* OR manoeuv*) W/5 (planning OR planner* OR optim* OR generat* OR construct* OR smooth*)) OR "steering function*" OR "steering method*" OR (steer* W/3 (nonholonomic OR "non-holonomic")) OR (("collision avoidance" OR "obstacle avoidance") AND optim*)) AND (nonholonomic OR "non-holonomic" OR "car-like" OR carlike OR Ackermann OR kinematic* OR kinodynamic* OR curvature OR geometr* OR "steering angle*" OR "steering rate*" OR "turning radius" OR confined OR narrow OR tight OR unstructured OR clutter* OR "free space" OR dock* OR hitch* OR revers* OR backward* OR configuration* OR nonstationary OR ({dynamics} AND (uncertain* OR sensing OR safety))))))
+)
+AND LANGUAGE(english)
+AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(ch) OR DOCTYPE(re))
+AND NOT (
+  TITLE(aerial OR UAV* OR drone* OR quadrotor* OR quadcopter* OR multirotor* OR "unmanned aircraft" OR airspace OR spacecraft OR satellite* OR "space rendezvous" OR lunar OR planetary OR orbiter* OR orbit* OR landing OR rocket* OR missile* OR "underwater vehicle*" OR "underwater robot*" OR AUV* OR UUV* OR USV* OR vessel* OR ship OR ships OR tugboat* OR maritime OR marine OR "robotic arm*" OR "robotic manipulator*" OR humanoid* OR quadruped* OR biped*)
+  AND NOT TITLE(parking OR unparking OR "ground vehicle*" OR "wheeled robot*" OR "mobile robot*" OR car OR cars OR automobile* OR Ackermann OR "car-like" OR rover*)
+)

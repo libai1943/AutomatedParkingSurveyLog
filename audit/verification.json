@@ -1,0 +1,16 @@
+{
+  "verification_date": "2026-12-09",
+  "status": "PASS",
+  "reported_flow": [
+    13561,
+    805,
+    167
+  ],
+  "checks": [
+    "Original query and retrieval fingerprints.",
+    "Final decisions and per-record exclusion or identity reasons.",
+    "Fixed corpus membership, selected study features and manuscript sections.",
+    "Figure memberships, counts and authorship statistics.",
+    "CSV and evidence-workbook equality."
+  ]
+}
