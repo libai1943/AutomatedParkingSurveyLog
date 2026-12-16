@@ -1,5 +1,5 @@
 {
-  "verification_date": "2026-12-09",
+  "verification_date": "2026-12-16",
   "status": "PASS",
   "reported_flow": [
     13561,
@@ -11,6 +11,8 @@
     "Final decisions and per-record exclusion or identity reasons.",
     "Fixed corpus membership, selected study features and manuscript sections.",
     "Figure memberships, counts and authorship statistics.",
-    "CSV and evidence-workbook equality."
-  ]
+    "CSV and evidence-workbook equality.",
+    "Figure 8 study identities, evidence fields, publication links, formula results and displayed distributions."
+  ],
+  "figure8_reference_map_sha256": "a1da92328fdade9c02277f5872911c090f2571ea8b02c88213328a808bacff26"
 }

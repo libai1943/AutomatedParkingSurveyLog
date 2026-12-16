@@ -2,15 +2,15 @@
 
 **13,561 → 805 → 167**
 
-This repository contains the Scopus retrieval, final literature selection, and source data for Figures 1 and 2.
+This repository documents the Scopus search and the selection of studies for the automated parking survey. [Figure 1](#figure-1) traces planning methods and [Figure 2](#figure-2) maps coauthorship across 805 eligible publications. [Figure 8](#figure-8) summarizes the experimental evidence reported in the 167 studies reviewed in detail.
 
 | Set | Contents | Records |
 |---|---|---|
 | **13,561** | Original database records and final eligibility decisions | [Original CSV](data/01_scopus_raw_13561.csv) · [Final decisions](data/02_final_eligibility_13561.csv) |
 | **805** | Eligible corpus, evidence locators and primary categories | [Corpus list](figures/figure1/data/corpus_805.csv) · [Corpus evidence](data/03_corpus_805_evidence.csv) |
-| **167** | Representative studies discussed in the manuscript | [Study features and manuscript sections](narrative/selected167.csv) · [Membership flags](narrative/selection805_to167.csv) |
+| **167** | Representative studies and their validation evidence | [Study features and manuscript sections](narrative/selected167.csv) · [Membership flags](narrative/selection805_to167.csv) · [Figure 8 records](narrative/validation167.csv) |
 
-[The evidence workbook](workbooks/review_evidence.xlsx) brings together final eligibility, selected-study features, corpus membership, Figure 1 markers, and author frequencies.
+[The evidence workbook](workbooks/review_evidence.xlsx) brings together final eligibility, selected-study features, corpus membership, Figure 1 markers, and author frequencies. The [Figure 8 workbook](workbooks/validation167.xlsx) pairs a filterable study list with formulas for all counts and percentages.
 
 ## Search
 
@@ -58,7 +58,7 @@ Exclusions concern unrelated scenarios or vehicle structures, parking management
 
 Representative studies were selected for distinctive planning mechanisms and their role in explaining methodological development. Coverage spans the six families and their important subbranches, with balance reflecting technical diversity. For closely related contributions from the same author team, the more characteristic and informative work was preferred. A mature journal article was preferred when it developed and represented the corresponding conference contribution.
 
-Each selected study has a concise technical-feature note and its manuscript section in [selected167.csv](narrative/selected167.csv). The full eligible corpus supplies the literature statistics in Figures 1 and 2.
+Each selected study has a concise technical-feature note and its manuscript section in [selected167.csv](narrative/selected167.csv). The same study IDs link these features to the [validation records](narrative/validation167.csv) for Figure 8.
 
 ## Figure 1
 
@@ -72,10 +72,27 @@ Each selected study has a concise technical-feature note and its manuscript sect
 
 Authors with at least **three** publications receive name labels. All coauthors in their connected components remain visible as nodes. The complete ranking includes all normalized author identities and their supporting publication IDs. [Identity data](figures/figure2/data/authorship805.json) preserve supported name variants. [Drawing notes](figures/figure2/README.md) describe the layout and visual encoding.
 
+## Figure 8
+
+[Study records (CSV)](narrative/validation167.csv) · [Filterable workbook (Excel)](workbooks/validation167.xlsx) · [Figure 8 (PDF)](figures/figure8/validation-statistics.pdf) · [Coding guide](docs/data_dictionary.md#figure-8)
+
+Each of the **167 representative studies** contributes one observation to each row. Percentages use all 167 studies, including those with unclear reporting. A study can contribute evidence to several indicators.
+
+| Indicator | Reported | Absent | Unclear |
+|---|---:|---:|---:|
+| Physical tests | 72 (43.1%) | 92 (55.1%) | 3 (1.8%) |
+| Execution simulation | 70 (41.9%) | 76 (45.5%) | 21 (12.6%) |
+| Runtime reporting | 101 (60.5%) | 35 (21.0%) | 31 (18.6%) |
+| Repeated trials | 82 (49.1%) | 47 (28.1%) | 38 (22.8%) |
+
+Each record identifies the study, describes its experiments, and points to the relevant pages and publication. **Reported** means the paper documents the item. **Absent** means the paper gives no report of it. **Unclear** means the description leaves its status uncertain.
+
+To check a count, filter the corresponding column on the **Studies** sheet. For example, filtering **Execution simulation** to **Reported** gives 70 studies. The evidence notes explain how the authors evaluated tracking or vehicle response. The **Summary** sheet computes the four distributions from the complete study list.
+
 ## Verification
 
 ```bash
 python scripts/verify.py
 ```
 
-The verifier checks membership, exclusion fields, evidence locators, figure statistics, spreadsheet values and source fingerprints. [Field definitions](docs/data_dictionary.md) explain the data columns; [SHA256SUMS.txt](audit/SHA256SUMS.txt) identifies the published files. Source-paper full texts and access credentials are not distributed.
+Run `python scripts/verify_validation.py` to reproduce the Figure 8 table alone. The full verifier checks membership, exclusion fields, evidence locators, figure statistics, spreadsheet values and source fingerprints. [Field definitions](docs/data_dictionary.md) explain the data columns; [SHA256SUMS.txt](audit/SHA256SUMS.txt) identifies the published files. Source-paper full texts and access credentials are not distributed.

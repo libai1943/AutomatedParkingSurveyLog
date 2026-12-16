@@ -34,7 +34,7 @@ with zipfile.ZipFile(R/'workbooks/01_retrieval_13561.xlsx') as z:
    values+=['']*(len(expected[count])-len(values));assert values==expected[count]
    count+=1;row.clear()
  assert count==len(expected)
-for script in ['verify_narrative.py','verify_figures.py','verify_evidence.py']:
+for script in ['verify_narrative.py','verify_figures.py','verify_evidence.py','verify_validation.py']:
  subprocess.run([sys.executable,str(R/'scripts'/script)],check=True)
 for line in (R/'audit/SHA256SUMS.txt').read_text(encoding='utf-8').splitlines():
  h,name=line.split('  ',1);assert sha(R/name)==h,name

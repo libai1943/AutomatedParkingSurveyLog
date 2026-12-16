@@ -1,6 +1,6 @@
-# Evidence behind Figures 1 and 2
+# Evidence behind Figures 1, 2 and 8
 
-Both figures use the fixed **805-entry corpus**. The manuscript's **167-study** selection provides detailed discussion while the broader corpus supplies the statistical map.
+Figures 1 and 2 describe the **805 eligible publications**. [Figure 8](#figure-8) summarizes the validation evidence in the **167 studies** reviewed in detail.
 
 ## Figure 1
 
@@ -23,3 +23,9 @@ Each publication contributes once to its primary-family/year cell. Topic tags ca
 Each distinct author receives one credit per publication. Authors with at least three publications receive name labels; all coauthors in the associated connected components remain visible as nodes. Hidden components remain in the complete data. Names use given-name-before-family-name order, with supported middle names/initials and distinct unproven homonyms. Node area encodes publication count and edge width encodes shared publications.
 
 The [evidence workbook](../workbooks/review_evidence.xlsx) includes marker explanations and the full author ranking. `python scripts/verify_figures.py` and `python scripts/verify_evidence.py` check memberships, counts and the published reading copy.
+
+## Figure 8
+
+The [chart](figure8/validation-statistics.pdf) counts physical tests, simulated execution, runtime reporting and repeated trials. Each indicator has the same denominator of 167 studies. The [study records](../narrative/validation167.csv) give the four codes, source pages, evidence notes and publication links.
+
+The [workbook](../workbooks/validation167.xlsx) recomputes all counts and percentages. See the [coding guide](../docs/data_dictionary.md#figure-8) and [summary table](../README.md#figure-8). Run `python scripts/verify_validation.py` from the repository root to reproduce the table.
